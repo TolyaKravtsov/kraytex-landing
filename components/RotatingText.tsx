@@ -37,110 +37,112 @@ export interface RotatingTextProps {
   elementLevelClassName?: string;
 }
 
-const RotatingText = forwardRef<RotatingTextRef, RotatingTextProps>((props, ref) => {
-  const {
-    texts,
-    transition = { type: "spring", damping: 25, stiffness: 300 },
-    initial = { y: "100%", opacity: 0 },
-    animate = { y: 0, opacity: 1 },
-    exit = { y: "-120%", opacity: 0 },
-    animatePresenceMode = "wait",
-    animatePresenceInitial = false,
-    rotationInterval = 2000,
-    staggerDuration = 0,
-    staggerFrom = "first",
-    loop = true,
-    auto = true,
-    splitBy = "characters",
-    onNext,
-    mainClassName,
-    splitLevelClassName,
-    elementLevelClassName,
-    ...rest
-  } = props;
+const RotatingText = forwardRef<RotatingTextRef, RotatingTextProps>(
+  (props, ref) => {
+    const {
+      texts,
+      transition = { type: "spring", damping: 25, stiffness: 300 },
+      initial = { y: "100%", opacity: 0 },
+      animate = { y: 0, opacity: 1 },
+      exit = { y: "-120%", opacity: 0 },
+      animatePresenceMode = "wait",
+      animatePresenceInitial = false,
+      rotationInterval = 2000,
+      staggerDuration = 0,
+      staggerFrom = "first",
+      loop = true,
+      auto = true,
+      splitBy = "characters",
+      onNext,
+      mainClassName,
+      splitLevelClassName,
+      elementLevelClassName,
+      ...rest
+    } = props;
 
-  const [currentTextIndex, setCurrentTextIndex] = useState(0);
+    const [currentTextIndex, setCurrentTextIndex] = useState(0);
 
-  const elements = buildTextElements(texts[currentTextIndex], splitBy);
+    const elements = buildTextElements(texts[currentTextIndex], splitBy);
 
-  const handleIndexChange = (newIndex: number) => {
-    setCurrentTextIndex(newIndex);
-    if (onNext) onNext(newIndex);
-  };
+    const handleIndexChange = (newIndex: number) => {
+      setCurrentTextIndex(newIndex);
+      if (onNext) onNext(newIndex);
+    };
 
-  const next = () => {
-    const nextIndex =
-      currentTextIndex === texts.length - 1
-        ? loop
-          ? 0
-          : currentTextIndex
-        : currentTextIndex + 1;
-    if (nextIndex !== currentTextIndex) handleIndexChange(nextIndex);
-  };
+    const next = () => {
+      const nextIndex =
+        currentTextIndex === texts.length - 1
+          ? loop
+            ? 0
+            : currentTextIndex
+          : currentTextIndex + 1;
+      if (nextIndex !== currentTextIndex) handleIndexChange(nextIndex);
+    };
 
-  const previous = () => {
-    const prevIndex =
-      currentTextIndex === 0
-        ? loop
-          ? texts.length - 1
-          : currentTextIndex
-        : currentTextIndex - 1;
-    if (prevIndex !== currentTextIndex) handleIndexChange(prevIndex);
-  };
+    const previous = () => {
+      const prevIndex =
+        currentTextIndex === 0
+          ? loop
+            ? texts.length - 1
+            : currentTextIndex
+          : currentTextIndex - 1;
+      if (prevIndex !== currentTextIndex) handleIndexChange(prevIndex);
+    };
 
-  const jumpTo = (index: number) => {
-    const validIndex = Math.max(0, Math.min(index, texts.length - 1));
-    if (validIndex !== currentTextIndex) handleIndexChange(validIndex);
-  };
+    const jumpTo = (index: number) => {
+      const validIndex = Math.max(0, Math.min(index, texts.length - 1));
+      if (validIndex !== currentTextIndex) handleIndexChange(validIndex);
+    };
 
-  const reset = () => {
-    if (currentTextIndex !== 0) handleIndexChange(0);
-  };
+    const reset = () => {
+      if (currentTextIndex !== 0) handleIndexChange(0);
+    };
 
-  useImperativeHandle(ref, () => ({ next, previous, jumpTo, reset }));
+    useImperativeHandle(ref, () => ({ next, previous, jumpTo, reset }));
 
-  useEffect(() => {
-    if (!auto) return;
-    const intervalId = setInterval(next, rotationInterval);
-    return () => clearInterval(intervalId);
-  }, [currentTextIndex, texts.length, loop, rotationInterval, auto]);
+    useEffect(() => {
+      if (!auto) return;
+      const intervalId = setInterval(next, rotationInterval);
+      return () => clearInterval(intervalId);
+    }, [currentTextIndex, texts.length, loop, rotationInterval, auto]);
 
-  return (
-    <motion.span
-      className={cn("text-rotate", mainClassName)}
-      {...rest}
-      layout
-      transition={transition}
-    >
-      <span className="text-rotate-sr-only">{texts[currentTextIndex]}</span>
-      <AnimatePresence
-        mode={animatePresenceMode}
-        initial={animatePresenceInitial}
+    return (
+      <motion.span
+        className={cn("text-rotate", mainClassName)}
+        {...rest}
+        layout
+        transition={transition}
       >
-        <motion.span
-          key={currentTextIndex}
-          className={cn(
-            splitBy === "lines" ? "text-rotate-lines" : "text-rotate",
-          )}
-          layout
-          aria-hidden="true"
+        <span className="text-rotate-sr-only">{texts[currentTextIndex]}</span>
+        <AnimatePresence
+          mode={animatePresenceMode}
+          initial={animatePresenceInitial}
         >
-          <RotatingTextWords
-            elements={elements}
-            initial={initial}
-            animate={animate}
-            exit={exit}
-            transition={transition}
-            staggerFrom={staggerFrom}
-            staggerDuration={staggerDuration}
-            splitLevelClassName={splitLevelClassName}
-            elementLevelClassName={elementLevelClassName}
-          />
-        </motion.span>
-      </AnimatePresence>
-    </motion.span>
-  );
-});
+          <motion.span
+            key={currentTextIndex}
+            className={cn(
+              splitBy === "lines" ? "text-rotate-lines" : "text-rotate",
+            )}
+            layout
+            aria-hidden="true"
+          >
+            <RotatingTextWords
+              elements={elements}
+              initial={initial}
+              animate={animate}
+              exit={exit}
+              transition={transition}
+              staggerFrom={staggerFrom}
+              staggerDuration={staggerDuration}
+              splitLevelClassName={splitLevelClassName}
+              elementLevelClassName={elementLevelClassName}
+            />
+          </motion.span>
+        </AnimatePresence>
+      </motion.span>
+    );
+  },
+);
 
 RotatingText.displayName = "RotatingText";
 export default RotatingText;
