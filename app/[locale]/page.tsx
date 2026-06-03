@@ -1,0 +1,29 @@
+import { Nav } from "@/components/landing/Nav";
+import { HeroSection } from "@/components/landing/HeroSection";
+import { MarqueeStrip } from "@/components/landing/MarqueeStrip";
+import { SolutionsSection } from "@/components/landing/SolutionsSection";
+import { StatsSection } from "@/components/landing/StatsSection";
+import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
+import { IndustriesSection } from "@/components/landing/IndustriesSection";
+import { TechSection } from "@/components/landing/TechSection";
+import { ContactSection } from "@/components/landing/ContactSection";
+import { FooterSection } from "@/components/landing/FooterSection";
+
+export default function HomePage() {
+  return (
+    <>
+      <Nav />
+      <main>
+        <HeroSection />
+        <MarqueeStrip />
+        <SolutionsSection />
+        <StatsSection />
+        <HowItWorksSection />
+        <IndustriesSection />
+        <TechSection />
+        <ContactSection />
+      </main>
+      <FooterSection />
+    </>
+  );
+}
