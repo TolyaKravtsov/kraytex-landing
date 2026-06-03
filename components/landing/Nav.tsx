@@ -24,8 +24,10 @@ export function Nav() {
   return (
     <nav
       style={{
-        position: "sticky",
+        position: "fixed",
         top: 0,
+        left: 0,
+        right: 0,
         zIndex: 100,
         height: "68px",
         display: "flex",
@@ -122,25 +124,26 @@ export function Nav() {
           </a>
         </div>
 
-        {/* Mobile CTA only */}
-        <a
-          href="#contact"
-          className="flex md:hidden"
-          style={{
-            marginLeft: "auto",
-            fontFamily: "var(--font-mono)",
-            fontSize: "11px",
-            fontWeight: 600,
-            letterSpacing: "0.08em",
-            textTransform: "uppercase",
-            background: "var(--cv-accent)",
-            color: "var(--cv-on-accent)",
-            textDecoration: "none",
-            padding: "7px 14px",
-          }}
-        >
-          {translations("cta")}
-        </a>
+        {/* Mobile: locale switcher + CTA */}
+        <div className="flex md:hidden" style={{ marginLeft: "auto", alignItems: "center", gap: "10px" }}>
+          <LocaleSwitcher />
+          <a
+            href="#contact"
+            style={{
+              fontFamily: "var(--font-mono)",
+              fontSize: "11px",
+              fontWeight: 600,
+              letterSpacing: "0.08em",
+              textTransform: "uppercase",
+              background: "var(--cv-accent)",
+              color: "var(--cv-on-accent)",
+              textDecoration: "none",
+              padding: "7px 14px",
+            }}
+          >
+            {translations("cta")}
+          </a>
+        </div>
       </div>
     </nav>
   );

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Newsreader, IBM_Plex_Mono } from "next/font/google";
+import { Newsreader, Spectral, IBM_Plex_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -11,6 +11,13 @@ import "../globals.css";
 const newsreader = Newsreader({
   variable: "--font-display",
   subsets: ["latin", "latin-ext"],
+  weight: ["300", "400", "500", "600"],
+  style: ["normal", "italic"],
+});
+
+const spectral = Spectral({
+  variable: "--font-display-cyr",
+  subsets: ["latin", "latin-ext", "cyrillic"],
   weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
 });
@@ -42,7 +49,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${newsreader.variable} ${ibmPlexMono.variable} antialiased`}>
+    <html lang={locale} className={`${newsreader.variable} ${spectral.variable} ${ibmPlexMono.variable} antialiased`}>
       <body>
         <JsonLd />
         <NextIntlClientProvider locale={locale} messages={messages}>

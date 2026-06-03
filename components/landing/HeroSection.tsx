@@ -101,9 +101,6 @@ export function HeroSection() {
                 </span>
               </em>
             </span>
-            <span style={{ display: "block" }}>
-              {translations("heading2post")} {translations("heading3")}
-            </span>
           </h1>
         </Reveal>
 

@@ -28,7 +28,7 @@ export function HeroCta() {
     <Reveal immediate delay={240}>
       <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
         <a
-          href="#solutions"
+          href="#contact"
           style={{
             ...sharedStyle,
             background: "var(--cv-accent)",
@@ -47,7 +47,7 @@ export function HeroCta() {
           </svg>
         </a>
         <a
-          href="#contact"
+          href="#solutions"
           style={{
             ...sharedStyle,
             background: "transparent",

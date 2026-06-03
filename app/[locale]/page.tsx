@@ -14,7 +14,7 @@ export default function HomePage() {
   return (
     <>
       <Nav />
-      <main>
+      <main style={{ paddingTop: "68px" }}>
         <HeroSection />
         <DemoMarquee />
         <SolutionsSection />
