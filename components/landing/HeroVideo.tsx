@@ -1,0 +1,127 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+
+const ACCENT_COLOR = "#1f4fd0";
+
+const CORNER_POSITIONS = [
+  {
+    top: 12,
+    left: 12,
+    borderTop: "2px solid",
+    borderLeft: "2px solid",
+    borderBottom: "none",
+    borderRight: "none",
+  },
+  {
+    top: 12,
+    right: 12,
+    borderTop: "2px solid",
+    borderRight: "2px solid",
+    borderBottom: "none",
+    borderLeft: "none",
+  },
+  {
+    bottom: 12,
+    left: 12,
+    borderBottom: "2px solid",
+    borderLeft: "2px solid",
+    borderTop: "none",
+    borderRight: "none",
+  },
+  {
+    bottom: 12,
+    right: 12,
+    borderBottom: "2px solid",
+    borderRight: "2px solid",
+    borderTop: "none",
+    borderLeft: "none",
+  },
+] as const;
+
+interface HeroVideoProps {
+  src: string;
+  poster?: string;
+}
+
+export function HeroVideo({ src, poster }: HeroVideoProps) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const videoElement = videoRef.current;
+    if (!videoElement) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          videoElement.load();
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.1 },
+    );
+
+    observer.observe(videoElement);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      style={{
+        width: "100%",
+        maxWidth: "560px",
+        aspectRatio: "16/9",
+        background: "#0a0a0c",
+        position: "relative",
+        overflow: "hidden",
+        fontFamily: "var(--font-mono)",
+      }}
+    >
+      <video
+        ref={videoRef}
+        preload="none"
+        poster={poster}
+        autoPlay
+        muted
+        loop
+        playsInline
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          display: "block",
+        }}
+      >
+        {src && <source src={src} type="video/mp4" />}
+      </video>
+
+      {/* Scan line */}
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          height: "2px",
+          zIndex: 10,
+          pointerEvents: "none",
+          background: `linear-gradient(90deg, transparent, ${ACCENT_COLOR}, transparent)`,
+          animation: "cv-scan 3.4s linear infinite",
+        }}
+      />
+
+      {/* Corner brackets */}
+      {CORNER_POSITIONS.map((cornerStyle, cornerIndex) => (
+        <div
+          key={cornerIndex}
+          style={{
+            position: "absolute",
+            width: "16px",
+            height: "16px",
+            borderColor: ACCENT_COLOR,
+            ...cornerStyle,
+          }}
+        />
+      ))}
+    </div>
+  );
+}

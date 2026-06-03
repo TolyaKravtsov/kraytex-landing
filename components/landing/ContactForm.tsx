@@ -6,8 +6,10 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useTranslations } from "next-intl";
 import { StarBorder } from "@/components/ui/StarBorder";
+import { Alert } from "@/components/ui/Alert";
+import { AlertDescription } from "@/components/ui/AlertDescription";
+import { AlertTitle } from "@/components/ui/AlertTitle";
 import { ContactFormField, inputBaseStyle } from "./ContactFormField";
-import { ContactFormSuccess } from "./ContactFormSuccess";
 
 const contactSchema = z.object({
   name: z.string().min(1),
@@ -20,7 +22,7 @@ type ContactFormValues = z.infer<typeof contactSchema>;
 
 export function ContactForm() {
   const translations = useTranslations("Contact");
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const [focusedField, setFocusedField] = useState<string | null>(null);
 
   const {
@@ -31,8 +33,17 @@ export function ContactForm() {
     resolver: zodResolver(contactSchema),
   });
 
-  const onSubmit = (_formData: ContactFormValues) => {
-    setIsSubmitted(true);
+  const onSubmit = async (formData: ContactFormValues) => {
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      setStatus(res.ok ? "success" : "error");
+    } catch {
+      setStatus("error");
+    }
   };
 
   const getInputStyle = (fieldName: string): React.CSSProperties => ({
@@ -42,10 +53,6 @@ export function ContactForm() {
         ? "var(--cv-accent)"
         : "var(--cv-border-strong)",
   });
-
-  if (isSubmitted) {
-    return <ContactFormSuccess />;
-  }
 
   return (
     <form
@@ -128,6 +135,20 @@ export function ContactForm() {
       >
         {translations("form.submit")}
       </StarBorder>
+
+      {status === "success" && (
+        <Alert>
+          <AlertTitle>{translations("successTitle")}</AlertTitle>
+          <AlertDescription>{translations("successBody")}</AlertDescription>
+        </Alert>
+      )}
+
+      {status === "error" && (
+        <Alert variant="destructive">
+          <AlertTitle>{translations("errorTitle")}</AlertTitle>
+          <AlertDescription>{translations("errorBody")}</AlertDescription>
+        </Alert>
+      )}
     </form>
   );
 }
