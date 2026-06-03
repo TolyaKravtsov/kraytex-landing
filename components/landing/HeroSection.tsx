@@ -3,9 +3,11 @@
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { DetectionVisual } from "./DetectionVisual";
+import { HeroVideo } from "./HeroVideo";
 import RotatingText from "@/components/RotatingText";
 import { HeroCta } from "./HeroCta";
+
+const SHOWCASE_VIDEO_SRC = process.env.NEXT_PUBLIC_SHOWCASE_VIDEO_URL ?? "";
 
 export function HeroSection() {
   const translations = useTranslations("Hero");
@@ -95,7 +97,11 @@ export function HeroSection() {
                       splitBy="characters"
                       staggerDuration={0.025}
                       staggerFrom="first"
-                      transition={{ type: "spring", damping: 28, stiffness: 280 }}
+                      transition={{
+                        type: "spring",
+                        damping: 28,
+                        stiffness: 280,
+                      }}
                       initial={{ y: "110%", opacity: 0 }}
                       animate={{ y: 0, opacity: 1 }}
                       exit={{ y: "-110%", opacity: 0 }}
@@ -131,7 +137,7 @@ export function HeroSection() {
         {/* Right column */}
         <Reveal immediate delay={200}>
           <div style={{ display: "flex", justifyContent: "center" }}>
-            <DetectionVisual />
+            <HeroVideo src={SHOWCASE_VIDEO_SRC} />
           </div>
         </Reveal>
       </div>

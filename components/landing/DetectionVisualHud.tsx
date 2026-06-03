@@ -40,9 +40,20 @@ export function DetectionStatusBar({ timeDisplay }: StatusBarProps) {
         <span style={{ color: "#ef4444", fontWeight: 600 }}>REC</span>
       </span>
       <span style={{ flexShrink: 0 }}>STREAM_01</span>
-      <span style={{ flexShrink: 1, overflow: "hidden", whiteSpace: "nowrap" }}>30 FPS</span>
-      <span style={{ flexShrink: 2, overflow: "hidden", whiteSpace: "nowrap" }}>1920×1080</span>
-      <span style={{ marginLeft: "auto", color: "#eceae3", flexShrink: 0, paddingLeft: "4px" }}>
+      <span style={{ flexShrink: 1, overflow: "hidden", whiteSpace: "nowrap" }}>
+        30 FPS
+      </span>
+      <span style={{ flexShrink: 2, overflow: "hidden", whiteSpace: "nowrap" }}>
+        1920×1080
+      </span>
+      <span
+        style={{
+          marginLeft: "auto",
+          color: "#eceae3",
+          flexShrink: 0,
+          paddingLeft: "4px",
+        }}
+      >
         {timeDisplay}
       </span>
     </div>

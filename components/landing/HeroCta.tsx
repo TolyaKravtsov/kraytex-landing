@@ -2,10 +2,27 @@
 
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/ui/Reveal";
-import { StarBorder } from "@/components/ui/StarBorder";
 
 export function HeroCta() {
   const translations = useTranslations("Hero");
+
+  const sharedStyle: React.CSSProperties = {
+    fontFamily: "var(--font-mono)",
+    fontSize: "12px",
+    fontWeight: 600,
+    letterSpacing: "0.08em",
+    textTransform: "uppercase",
+    textDecoration: "none",
+    padding: "14px 24px",
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: "8px",
+    borderRadius: "6px",
+    transition: "opacity 0.15s",
+    width: "210px",
+    boxSizing: "border-box",
+  };
 
   return (
     <Reveal immediate delay={240}>
@@ -13,23 +30,9 @@ export function HeroCta() {
         <a
           href="#solutions"
           style={{
-            fontFamily: "var(--font-mono)",
-            fontSize: "12px",
-            fontWeight: 600,
-            letterSpacing: "0.08em",
-            textTransform: "uppercase",
+            ...sharedStyle,
             background: "var(--cv-accent)",
             color: "var(--cv-on-accent)",
-            textDecoration: "none",
-            padding: "14px 24px",
-            display: "inline-flex",
-            alignItems: "center",
-            justifyContent: "center",
-            gap: "8px",
-            borderRadius: "6px",
-            transition: "opacity 0.15s",
-            width: "210px",
-            boxSizing: "border-box",
           }}
         >
           {translations("ctaPrimary")}
@@ -43,23 +46,17 @@ export function HeroCta() {
             />
           </svg>
         </a>
-        <StarBorder
-          as="a"
+        <a
           href="#contact"
-          thickness={2}
           style={{
-            fontFamily: "var(--font-mono)",
-            fontSize: "12px",
-            fontWeight: 600,
-            letterSpacing: "0.08em",
-            textTransform: "uppercase",
-            textDecoration: "none",
-            width: "210px",
+            ...sharedStyle,
+            background: "transparent",
+            color: "var(--cv-fg)",
+            border: "1.5px solid var(--cv-border)",
           }}
-          innerStyle={{ padding: "11px 24px" }}
         >
           {translations("ctaSecondary")}
-        </StarBorder>
+        </a>
       </div>
     </Reveal>
   );

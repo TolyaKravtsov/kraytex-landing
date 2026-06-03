@@ -227,7 +227,8 @@ html.cv-anim .cv-reveal.in {
 .stats-grid {
   display: grid;
   grid-template-columns: 1fr;
-
+  grid-auto-rows: 1fr;
+  align-items: stretch;
 }
 @media (min-width: 560px) {
   .stats-grid {

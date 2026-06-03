@@ -30,8 +30,10 @@ export function StatCard({
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          gap: "12px",
-          height: "clamp(160px, 20vw, 240px)",
+          gap: "16px",
+          height: "100%",
+          boxSizing: "border-box",
+          minHeight: "180px",
           transition: "background 0.2s",
           cursor: "default",
         }}
@@ -44,7 +46,16 @@ export function StatCard({
             "var(--cv-bg-alt)";
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+        {/* Number + unit row — always on one line */}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "baseline",
+            gap: "6px",
+            flexWrap: "nowrap",
+            overflow: "hidden",
+          }}
+        >
           <CountUp
             to={countTo}
             prefix={prefix}
@@ -52,25 +63,30 @@ export function StatCard({
             duration={1800}
             style={{
               fontFamily: "var(--font-display)",
-              fontSize: "clamp(40px, 4vw, 64px)",
+              fontSize: "clamp(36px, 3.6vw, 56px)",
               fontWeight: 300,
               lineHeight: 1,
               letterSpacing: "-0.03em",
               color: "var(--cv-text)",
+              flexShrink: 0,
             }}
           />
           <span
             style={{
               fontFamily: "var(--font-display)",
-              fontSize: "clamp(18px, 1.8vw, 28px)",
+              fontSize: "clamp(14px, 1.4vw, 22px)",
               fontWeight: 400,
               lineHeight: 1,
               color: "var(--cv-accent)",
+              whiteSpace: "nowrap",
+              flexShrink: 0,
             }}
           >
             {translations(`items.${statKey}.unit`)}
           </span>
         </div>
+
+        {/* Label + description — always at the bottom */}
         <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
           <div
             style={{
@@ -80,6 +96,7 @@ export function StatCard({
               letterSpacing: "0.06em",
               textTransform: "uppercase",
               color: "var(--cv-accent)",
+              lineHeight: 1.4,
             }}
           >
             {translations(`items.${statKey}.label`)}

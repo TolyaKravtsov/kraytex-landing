@@ -61,6 +61,6 @@ Small company, early stage. The pitch is **speed and practicality**: we can go f
 ## Contact
 
 - Name: Anatoli Krautsou
-- Email: hello@kraytex.io
+- Email: tolyakravtsov@kraytex.com
 - Phone: +48 500 613 730 · Warsaw
 - Legal entity: KRAYTEX VISION SYSTEMS AG · Warsaw

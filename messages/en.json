@@ -219,7 +219,7 @@
     "heading1": "Put your operation",
     "headingEm": "under the lens.",
     "body": "Send us a few lines about your line. We'll come back with a pilot scope and a realistic read on what vision can — and can't — do for you.",
-    "email": "hello@kraytex.io",
+    "email": "tolyakravtsov@kraytex.com",
     "phone": "+48 500 613 730 · Warsaw",
     "form": {
       "namePlaceholder": "Name",
@@ -227,13 +227,17 @@
       "emailPlaceholder": "Work email",
       "messagePlaceholder": "What would you like vision to catch?",
       "submit": "Request a demo →",
+      "submitting": "Sending…",
       "nameRequired": "Name is required",
       "companyRequired": "Company is required",
       "emailRequired": "Work email is required",
       "emailInvalid": "Please enter a valid email"
     },
     "successTitle": "Thanks — message received.",
-    "successBody": "We typically reply within one business day."
+    "successBody": "We typically reply within one business day.",
+    "errorTitle": "Something went wrong.",
+    "errorBody": "Your message wasn't sent. Please try again or email us directly at tolyakravtsov@kraytex.com.",
+    "errorRetry": "Try again"
   },
   "Footer": {
     "tagline": "Computer vision for industrial operations that can't afford to miss.",
@@ -253,7 +257,7 @@
     },
     "connectTitle": "Connect",
     "connectLinks": {
-      "email": "hello@kraytex.io",
+      "email": "tolyakravtsov@kraytex.com",
       "linkedin": "LinkedIn",
       "github": "GitHub",
       "phone": "+48 500 613 730"
