@@ -24,6 +24,34 @@
     "ctaPrimary": "Переглянути рішення",
     "ctaSecondary": "Запросити демо"
   },
+  "DemoMarquee": {
+    "images": [
+      {
+        "alt": "Agricultural deployment — object detection on produce conveyor"
+      },
+      {
+        "alt": "Agricultural sorting — vision-based grading on the line"
+      },
+      {
+        "alt": "Maintenance prediction — anomaly detected on industrial equipment"
+      },
+      {
+        "alt": "Automotive cut-outs — part presence and position verification"
+      },
+      {
+        "alt": "Automotive warning label — label detection and compliance check"
+      },
+      {
+        "alt": "Display analysis — real-time reading of industrial screens"
+      },
+      {
+        "alt": "Real-time event monitoring — live detection feed on the floor"
+      },
+      {
+        "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure"
+      }
+    ]
+  },
   "Marquee": {
     "industries": [
       "Енергетика та ЖКГ",

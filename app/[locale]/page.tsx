@@ -1,6 +1,7 @@
 import { Nav } from "@/components/landing/Nav";
 import { HeroSection } from "@/components/landing/HeroSection";
 import { MarqueeStrip } from "@/components/landing/MarqueeStrip";
+import { DemoMarquee } from "@/components/landing/DemoMarquee";
 import { SolutionsSection } from "@/components/landing/SolutionsSection";
 import { StatsSection } from "@/components/landing/StatsSection";
 import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
@@ -15,9 +16,10 @@ export default function HomePage() {
       <Nav />
       <main>
         <HeroSection />
-        <MarqueeStrip />
+        <DemoMarquee />
         <SolutionsSection />
         <StatsSection />
+        <MarqueeStrip />
         <HowItWorksSection />
         <IndustriesSection />
         <TechSection />
