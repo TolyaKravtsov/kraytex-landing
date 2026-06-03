@@ -1,0 +1,264 @@
+{
+  "Nav": {
+    "brand": "KRAYTEX",
+    "links": {
+      "solutions": "Lösungen",
+      "impact": "Wirkung",
+      "industries": "Branchen",
+      "technology": "Technologie"
+    },
+    "cta": "Demo buchen"
+  },
+  "Hero": {
+    "eyebrow": "Industrielles Computer Vision",
+    "heading1": "Vom Videomaterial",
+    "heading2pre": "zur",
+    "heading2post": "Erkennung",
+    "heading3": "in Tagen.",
+    "rotatingWords": [
+      "schnellen",
+      "präzisen",
+      "zuverlässigen"
+    ],
+    "body": "Wir filmen Ihren Prozess, trainieren ein benutzerdefiniertes Modell mit Ihren Daten und setzen es auf Ihrer Hardware ein – in Tagen, nicht Monaten. Eine Kamera. Echte Ergebnisse. Keine Infrastrukturänderungen.",
+    "ctaPrimary": "Lösungen erkunden",
+    "ctaSecondary": "Demo anfordern"
+  },
+  "Marquee": {
+    "industries": [
+      "Energie & Versorgung",
+      "Fertigung",
+      "Logistik",
+      "Bauwesen",
+      "Landwirtschaft",
+      "Pharmazeutik",
+      "Automobil",
+      "Bergbau",
+      "Infrastruktur",
+      "Lebensmittel & Getränke"
+    ]
+  },
+  "Solutions": {
+    "eyebrow": "Möglichkeiten",
+    "heading": "Was wir konkret umsetzen können.",
+    "body": "Jedes System wird auf Ihren Aufnahmen trainiert, an Ihrer Linie validiert und dort eingesetzt, wo die Arbeit stattfindet.",
+    "items": {
+      "1": {
+        "num": "01",
+        "title": "Zählen an der Linie",
+        "desc": "Zählt jede Einheit, die einen Kontrollpunkt passiert — Blumen, Flaschen, Teile, Paletten — aufgeteilt nach Typ oder Farbklasse. Läuft 24/7, Reset nach Zeitplan."
+      },
+      "2": {
+        "num": "02",
+        "title": "Farbänderungserkennung",
+        "desc": "Farbabweichungen werden in Echtzeit erkannt: falsche Farbstoffcharge, abweichende Reife, unerwartete Beschichtung. Der Alarm kommt, bevor das Problem die Linie verlässt."
+      },
+      "3": {
+        "num": "03",
+        "title": "Anwesenheit / Abwesenheit eines Objekts",
+        "desc": "Prüft, ob ein Bauteil, Etikett, Deckel oder Verbindungselement vorhanden ist — oder fehlt. Eine Kamera ersetzt Dutzende manueller Stichproben pro Schicht."
+      },
+      "4": {
+        "num": "04",
+        "title": "Befestigungs- und Montageverifikation",
+        "desc": "Kontrolliert, ob Schrauben, Clips und Stecker korrekt und an der richtigen Position sitzen. Kein Teil verlässt die Linie ohne verifizierten Frame."
+      },
+      "5": {
+        "num": "05",
+        "title": "Defekt- und Oberflächenanomalieerkennung",
+        "desc": "Risse, Kratzer, Verunreinigungen und Hohlräume werden mit Bildrate erkannt — weit unterhalb der Schwelle, die ein menschlicher Prüfer zuverlässig erkennen kann."
+      },
+      "6": {
+        "num": "06",
+        "title": "Prozess- und Durchsatzüberwachung",
+        "desc": "Zykluszeiten, Stillstandszeiten und Engpässe direkt aus vorhandenen Kamerafeeds messen — ohne neue Sensoren auf dem Boden."
+      }
+    }
+  },
+  "Stats": {
+    "eyebrow": "Was wir liefern",
+    "heading": "Schnell aufzubauen. Zuverlässig im Betrieb.",
+    "period": "Vom Pilot zur Produktion",
+    "items": {
+      "1": {
+        "value": "2–5",
+        "unit": "Tage",
+        "label": "Vom Videomaterial zum funktionierenden Modell",
+        "desc": "Wir zeichnen Ihren Prozess auf, extrahieren Frames, annotieren mit KI-Unterstützung und übergeben Ihnen in der ersten Woche einen trainierten Detektor."
+      },
+      "2": {
+        "value": "~400",
+        "unit": "Frames",
+        "label": "Datensatzgröße für das erste Modell",
+        "desc": "Ein fokussierter Satz von einigen hundert beschrifteten Bildern reicht aus, um für die meisten Anwendungsfälle einen zuverlässigen ersten Detektor zu trainieren."
+      },
+      "3": {
+        "value": "<50",
+        "unit": "ms",
+        "label": "Inferenz pro Frame",
+        "desc": "YOLOv8n läuft in Echtzeit auf Standard-Hardware — schnell genug, um jeden Frame eines Live-IP-Kamera-Feeds zu verarbeiten."
+      },
+      "4": {
+        "value": "100%",
+        "unit": "lokal",
+        "label": "Daten bleiben vor Ort",
+        "desc": "Alle Verarbeitungen laufen auf Ihrer Hardware. Ihre Aufnahmen und Ergebnisse verlassen die Anlage nie."
+      }
+    }
+  },
+  "Process": {
+    "eyebrow": "So funktioniert es",
+    "heading": "Vom Rohmaterial zum funktionierenden Detektor in vier Schritten.",
+    "items": {
+      "1": {
+        "title": "Filmen",
+        "desc": "3–10 Minuten Ihres Prozesses, aufgezeichnet mit einer vorhandenen Kamera — gleiche Position und Beleuchtung wie in der Produktion. Keine spezielle Hardware erforderlich."
+      },
+      "2": {
+        "title": "Annotieren",
+        "desc": "Wir extrahieren Frames aus dem Videomaterial und verwenden KI-gestützte automatische Beschriftung (Roboflow + SAM), um Objekte in Stunden statt Tagen zu annotieren. Sie überprüfen; wir korrigieren Grenzfälle."
+      },
+      "3": {
+        "title": "Trainieren",
+        "desc": "Ein benutzerdefiniertes YOLOv8-Modell wird auf Ihren beschrifteten Daten auf GPU trainiert — typischerweise ~100 Epochen. Das Ergebnis ist eine .pt-Gewichtsdatei, die auf Ihre spezifischen Objekte und Toleranzen abgestimmt ist."
+      },
+      "4": {
+        "title": "Einsetzen",
+        "desc": "Die Inferenz läuft vor Ort auf einem lokalen Server, der mit Ihren Kameras verbunden ist. Erkennungen werden über API in Echtzeit in Ihr ERP, Dashboard oder Alarmsystem eingespeist."
+      }
+    }
+  },
+  "Industries": {
+    "eyebrow": "Branchen",
+    "heading": "Wo wir für Sie automatisieren können.",
+    "body": "Dieselbe Erkennungs- und Tracking-Pipeline, angepasst an Ihre Domäne — trainiert auf Ihren Daten, abgestimmt auf Ihre Objekte und Toleranzen.",
+    "items": {
+      "1": {
+        "title": "Landwirtschaft & Lebensmittel",
+        "desc": "Zählung und Klassifizierung von Produkten auf Förderbändern, Ertragsschätzung, Kontaminationserkennung und Ernte-Qualitätskontrolle."
+      },
+      "2": {
+        "title": "Fertigung",
+        "desc": "Produktzählung auf Produktionslinien, Montageverifizierung, Oberflächendefekterkennung und dimensionale QA."
+      },
+      "3": {
+        "title": "Logistik & Lagerung",
+        "desc": "Paket- und Palettenzählung, Schadenbewertung beim Eingang, Durchsatzüberwachung an Ladedocks."
+      },
+      "4": {
+        "title": "Bauwesen & Sicherheit",
+        "desc": "PSA-Konformitätsüberwachung, Erkennung von Eintritten in Sperrzonen, Gerätenutzerungs-Tracking."
+      },
+      "5": {
+        "title": "Einzelhandel & Inventar",
+        "desc": "Regalbestandsüberwachung, Warteschlangenlängen-Schätzung, Personenzählung und Produktplatzierungsverifizierung."
+      },
+      "6": {
+        "title": "Pharmazeutik",
+        "desc": "Füllstands- und Versiegelungsprüfung, Etiketten- und Chargencode-Verifizierung, Partikelerkennung in Verpackungslinien."
+      }
+    }
+  },
+  "Tech": {
+    "eyebrow": "Technologie",
+    "heading": "Ein praktischer Stack, der schnell in die Produktion gelangt.",
+    "body": "Wir verwenden bewährte Open-Source-Tools — keine Black Boxes, keine Anbieterabhängigkeit. Derselbe Pipeline, der bei unserem ersten Pilot funktionierte, skaliert auf Ihre Anlage.",
+    "specs": {
+      "arch": {
+        "key": "ERKENNUNG",
+        "value": "YOLOv8n · Ultralytics"
+      },
+      "deploy": {
+        "key": "TRACKING",
+        "value": "ByteTrack (integriert)"
+      },
+      "uptime": {
+        "key": "ANNOTATION",
+        "value": "Roboflow · SAM3"
+      },
+      "compliance": {
+        "key": "EINSATZ",
+        "value": "Docker · vor Ort"
+      }
+    },
+    "points": {
+      "1": {
+        "title": "Benutzerdefinierte Modelle",
+        "desc": "Modelle, die ausschließlich auf Ihrem Videomaterial trainiert wurden. Ihre Objekte, Ihre Umgebung, Ihre Toleranzen — kein generischer vortrainierter Klassifikator."
+      },
+      "2": {
+        "title": "KI-gestützte Annotation",
+        "desc": "Roboflow + SAM3 beschriftet Ihre Frames automatisch in einem Bruchteil der Zeit manueller Beschriftung. Sie überprüfen; das Modell lernt aus Ihren Korrekturen."
+      },
+      "3": {
+        "title": "Stabiles Objekt-Tracking",
+        "desc": "ByteTrack weist jedem Objekt über Frames hinweg eine eindeutige ID zu, mittels IoU-Matching und Kalman-Filter — ein Produkt, eine Zählung, keine Duplikate."
+      },
+      "4": {
+        "title": "Verbindet sich mit Ihren Systemen",
+        "desc": "FastAPI-Backend mit REST- und WebSocket-Ausgaben. Zählungen und Ereignisse fließen in Echtzeit in Ihr ERP, MES, Dashboard oder Alarmsystem."
+      }
+    },
+    "stack": {
+      "ariaLabel": "Technologie-Stack",
+      "items": [
+        "Python",
+        "Ultralytics",
+        "Roboflow",
+        "OpenCV",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Google Colab"
+      ]
+    }
+  },
+  "Contact": {
+    "eyebrow": "Kontakt",
+    "heading1": "Stellen Sie Ihren Betrieb",
+    "headingEm": "unter die Lupe.",
+    "body": "Schreiben Sie uns ein paar Zeilen über Ihre Anlage. Wir melden uns mit einem Pilot-Umfang und einer realistischen Einschätzung, was Vision leisten kann — und was nicht.",
+    "email": "hello@kraytex.io",
+    "phone": "+48 500 613 730 · Warschau",
+    "form": {
+      "namePlaceholder": "Name",
+      "companyPlaceholder": "Unternehmen",
+      "emailPlaceholder": "Geschäftliche E-Mail",
+      "messagePlaceholder": "Was soll die Kamera erkennen?",
+      "submit": "Demo anfordern →",
+      "nameRequired": "Name ist erforderlich",
+      "companyRequired": "Unternehmen ist erforderlich",
+      "emailRequired": "Geschäftliche E-Mail ist erforderlich",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail ein"
+    },
+    "successTitle": "Danke — Nachricht erhalten.",
+    "successBody": "Wir antworten normalerweise innerhalb eines Werktages."
+  },
+  "Footer": {
+    "tagline": "Computer Vision für industrielle Betriebe, die sich keine Fehler leisten können.",
+    "solutionsTitle": "Lösungen",
+    "solutionsLinks": {
+      "defect": "Defekterkennung",
+      "inspection": "Sichtprüfung",
+      "tracking": "Asset-Tracking",
+      "analytics": "Prozessanalyse"
+    },
+    "companyTitle": "Unternehmen",
+    "companyLinks": {
+      "about": "Über uns",
+      "research": "Forschung",
+      "careers": "Karriere",
+      "press": "Presse"
+    },
+    "connectTitle": "Verbinden",
+    "connectLinks": {
+      "email": "hello@kraytex.io",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "phone": "+48 500 613 730"
+    },
+    "copyright": "© 2026 KRAYTEX VISION SYSTEMS AG · Warschau",
+    "legal": "DATENSCHUTZ · AGB · SICHERHEIT"
+  }
+}
