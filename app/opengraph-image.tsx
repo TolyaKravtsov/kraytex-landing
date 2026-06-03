@@ -85,8 +85,7 @@ export default function OgImage() {
           maxWidth: "680px",
         }}
       >
-        Custom-trained YOLOv8 models deployed on your hardware. Defect
-        detection, automated inspection, object tracking.
+        Custom-trained YOLOv8 models deployed on your hardware. Defect detection, automated inspection, object tracking.
       </div>
     </div>,
     { ...size },

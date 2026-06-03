@@ -15,11 +15,7 @@
     "heading2pre": "to",
     "heading2post": "detection",
     "heading3": "in days.",
-    "rotatingWords": [
-      "fast",
-      "accurate",
-      "reliable"
-    ],
+    "rotatingWords": ["fast", "accurate", "reliable"],
     "body": "We film your process, train a custom model on your data, and deploy it on your hardware — in days, not months. One camera. Real results. No infrastructure changes.",
     "ctaPrimary": "Explore solutions",
     "ctaSecondary": "Request a demo"

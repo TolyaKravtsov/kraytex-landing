@@ -15,10 +15,7 @@ const errorStyle: React.CSSProperties = {
   fontFamily: "var(--font-mono)",
 };
 
-export function ContactFormField({
-  errorMessage,
-  children,
-}: ContactFormFieldProps) {
+export function ContactFormField({ errorMessage, children }: ContactFormFieldProps) {
   return (
     <div>
       {children}

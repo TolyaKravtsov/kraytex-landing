@@ -9,8 +9,7 @@ import "./LogoLoop.css";
 
 export type { ImageLogoItem, NodeLogoItem, LogoItem } from "./LogoLoopItem";
 
-const toCss = (value: number | string | undefined) =>
-  typeof value === "number" ? `${value}px` : (value ?? undefined);
+const toCss = (value: number | string | undefined) => (typeof value === "number" ? `${value}px` : (value ?? undefined));
 
 interface LogoLoopProps {
   logos: LogoItem[];
@@ -53,20 +52,9 @@ export function LogoLoop({
   const [isHovered, setIsHovered] = useState(false);
 
   const isVertical = direction === "up" || direction === "down";
-  const effectiveHoverSpeed =
-    hoverSpeed !== undefined
-      ? hoverSpeed
-      : pauseOnHover === false
-        ? undefined
-        : 0;
+  const effectiveHoverSpeed = hoverSpeed !== undefined ? hoverSpeed : pauseOnHover === false ? undefined : 0;
   const magnitude = Math.abs(speed);
-  const dirMultiplier = isVertical
-    ? direction === "up"
-      ? 1
-      : -1
-    : direction === "left"
-      ? 1
-      : -1;
+  const dirMultiplier = isVertical ? (direction === "up" ? 1 : -1) : direction === "left" ? 1 : -1;
   const targetVelocity = magnitude * dirMultiplier * (speed < 0 ? -1 : 1);
 
   const { seqWidth, seqHeight, copyCount } = useLogoDimensions(
@@ -78,15 +66,7 @@ export function LogoLoop({
     isVertical,
   );
 
-  useAnimationLoop(
-    trackRef,
-    targetVelocity,
-    seqWidth,
-    seqHeight,
-    isHovered,
-    effectiveHoverSpeed,
-    isVertical,
-  );
+  useAnimationLoop(trackRef, targetVelocity, seqWidth, seqHeight, isHovered, effectiveHoverSpeed, isVertical);
 
   const cssVars = {
     "--logoloop-gap": `${gap}px`,
@@ -103,11 +83,7 @@ export function LogoLoop({
     .filter(Boolean)
     .join(" ");
   const containerStyle = {
-    width: isVertical
-      ? toCss(width) === "100%"
-        ? undefined
-        : toCss(width)
-      : (toCss(width) ?? "100%"),
+    width: isVertical ? (toCss(width) === "100%" ? undefined : toCss(width)) : (toCss(width) ?? "100%"),
     ...cssVars,
     ...style,
   } as React.CSSProperties;
@@ -132,22 +108,12 @@ export function LogoLoop({
   ));
 
   return (
-    <div
-      ref={containerRef}
-      className={rootClass}
-      style={containerStyle}
-      role="region"
-      aria-label={ariaLabel}
-    >
+    <div ref={containerRef} className={rootClass} style={containerStyle} role="region" aria-label={ariaLabel}>
       <div
         className="logoloop__track"
         ref={trackRef}
-        onMouseEnter={() =>
-          effectiveHoverSpeed !== undefined && setIsHovered(true)
-        }
-        onMouseLeave={() =>
-          effectiveHoverSpeed !== undefined && setIsHovered(false)
-        }
+        onMouseEnter={() => effectiveHoverSpeed !== undefined && setIsHovered(true)}
+        onMouseLeave={() => effectiveHoverSpeed !== undefined && setIsHovered(false)}
       >
         {logoLists}
       </div>

@@ -30,10 +30,7 @@ export function RotatingTextWords({
   splitLevelClassName,
   elementLevelClassName,
 }: RotatingTextWordsProps) {
-  const totalChars = elements.reduce(
-    (sum, wordObj) => sum + wordObj.characters.length,
-    0,
-  );
+  const totalChars = elements.reduce((sum, wordObj) => sum + wordObj.characters.length, 0);
 
   return elements.map((wordObj, wordIndex) => {
     const previousCharsCount = elements
@@ -41,10 +38,7 @@ export function RotatingTextWords({
       .reduce((sum, wordObj) => sum + wordObj.characters.length, 0);
 
     return (
-      <span
-        key={wordIndex}
-        className={cn("text-rotate-word", splitLevelClassName)}
-      >
+      <span key={wordIndex} className={cn("text-rotate-word", splitLevelClassName)}>
         {wordObj.characters.map((char, charIndex) => (
           <motion.span
             key={charIndex}
@@ -53,12 +47,7 @@ export function RotatingTextWords({
             exit={exit}
             transition={{
               ...transition,
-              delay: calcStaggerDelay(
-                previousCharsCount + charIndex,
-                totalChars,
-                staggerFrom,
-                staggerDuration,
-              ),
+              delay: calcStaggerDelay(previousCharsCount + charIndex, totalChars, staggerFrom, staggerDuration),
             }}
             className={cn("text-rotate-element", elementLevelClassName)}
           >

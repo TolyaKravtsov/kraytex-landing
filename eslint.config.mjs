@@ -33,25 +33,13 @@ const eslintConfig = defineConfig([
           varsIgnorePattern: "^_",
         },
       ],
-      "@stylistic/max-len": [
-        "error",
-        { code: 120, ignoreStrings: true, ignoreTemplateLiterals: true },
-      ],
-      "@stylistic/object-curly-newline": [
-        "error",
-        { multiline: true, consistent: true },
-      ],
-      "@stylistic/object-property-newline": [
-        "error",
-        { allowAllPropertiesOnSameLine: true },
-      ],
+      "@stylistic/max-len": ["error", { code: 120, ignoreStrings: true, ignoreTemplateLiterals: true }],
+      "@stylistic/object-curly-newline": ["error", { multiline: true, consistent: true }],
+      "@stylistic/object-property-newline": ["error", { allowAllPropertiesOnSameLine: true }],
       "@stylistic/function-paren-newline": ["error", "multiline-arguments"],
       "@stylistic/function-call-argument-newline": ["error", "consistent"],
       "@stylistic/jsx-first-prop-new-line": ["error", "multiline"],
-      "@stylistic/jsx-max-props-per-line": [
-        "error",
-        { maximum: 1, when: "multiline" },
-      ],
+      "@stylistic/jsx-max-props-per-line": ["error", { maximum: 1, when: "multiline" }],
       "@stylistic/indent": [
         "error",
         2,
@@ -64,12 +52,7 @@ const eslintConfig = defineConfig([
   },
 
   {
-    files: [
-      "**/__tests__/**/*.{ts,tsx}",
-      "**/*.{test,spec}.{ts,tsx}",
-      "jest.setup.ts",
-      "jest.config.ts",
-    ],
+    files: ["**/__tests__/**/*.{ts,tsx}", "**/*.{test,spec}.{ts,tsx}", "jest.setup.ts", "jest.config.ts"],
     rules: {
       "@typescript-eslint/no-explicit-any": "off",
       "@typescript-eslint/no-require-imports": "off",

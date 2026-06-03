@@ -14,8 +14,7 @@ export function ContactSection() {
       <div
         style={{
           display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fit, minmax(min(100%, 380px), 1fr))",
+          gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 380px), 1fr))",
           gap: "clamp(40px, 6vw, 80px)",
           alignItems: "start",
         }}

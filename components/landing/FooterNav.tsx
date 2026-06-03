@@ -23,12 +23,7 @@ const linkStyle: React.CSSProperties = {
 export async function FooterNav() {
   const translations = await getTranslations("Footer");
 
-  const solutionKeys = [
-    "defect",
-    "inspection",
-    "tracking",
-    "analytics",
-  ] as const;
+  const solutionKeys = ["defect", "inspection", "tracking", "analytics"] as const;
   const companyKeys = ["about", "research", "careers", "press"] as const;
   const connectKeys = ["email", "linkedin", "github", "phone"] as const;
 
@@ -36,7 +31,7 @@ export async function FooterNav() {
     <>
       <div>
         <div style={columnTitleStyle}>{translations("solutionsTitle")}</div>
-        {solutionKeys.map((key) => (
+        {solutionKeys.map(key => (
           <a key={key} href="#solutions" style={linkStyle}>
             {translations(`solutionsLinks.${key}`)}
           </a>
@@ -44,7 +39,7 @@ export async function FooterNav() {
       </div>
       <div>
         <div style={columnTitleStyle}>{translations("companyTitle")}</div>
-        {companyKeys.map((key) => (
+        {companyKeys.map(key => (
           <a key={key} href="#" style={linkStyle}>
             {translations(`companyLinks.${key}`)}
           </a>
@@ -52,16 +47,8 @@ export async function FooterNav() {
       </div>
       <div>
         <div style={columnTitleStyle}>{translations("connectTitle")}</div>
-        {connectKeys.map((key) => (
-          <a
-            key={key}
-            href={
-              key === "email"
-                ? `mailto:${translations("connectLinks.email")}`
-                : "#"
-            }
-            style={linkStyle}
-          >
+        {connectKeys.map(key => (
+          <a key={key} href={key === "email" ? `mailto:${translations("connectLinks.email")}` : "#"} style={linkStyle}>
             {translations(`connectLinks.${key}`)}
           </a>
         ))}

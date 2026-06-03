@@ -31,10 +31,7 @@ export function LogoLoopItem({ item, itemKey, renderItem }: LogoLoopItemProps) {
 
   const isNode = "node" in item;
   const content = isNode ? (
-    <span
-      className="logoloop__node"
-      aria-hidden={!!item.href && !(item as NodeLogoItem).ariaLabel}
-    >
+    <span className="logoloop__node" aria-hidden={!!item.href && !(item as NodeLogoItem).ariaLabel}>
       {(item as NodeLogoItem).node}
     </span>
   ) : (

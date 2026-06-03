@@ -15,11 +15,7 @@
     "heading2pre": "do",
     "heading2post": "wykrywania",
     "heading3": "w dni.",
-    "rotatingWords": [
-      "szybkiego",
-      "dokładnego",
-      "niezawodnego"
-    ],
+    "rotatingWords": ["szybkiego", "dokładnego", "niezawodnego"],
     "body": "Nagrywamy Twój proces, trenujemy dedykowany model na Twoich danych i wdrażamy go na Twoim sprzęcie — w dni, nie miesiące. Jedna kamera. Realne wyniki. Bez zmian infrastruktury.",
     "ctaPrimary": "Poznaj rozwiązania",
     "ctaSecondary": "Zamów demo"

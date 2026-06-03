@@ -3,14 +3,13 @@
 import "./StarBorder.css";
 import React from "react";
 
-type StarBorderProps<T extends React.ElementType = "button"> =
-  React.ComponentPropsWithoutRef<T> & {
-    as?: T;
-    color?: string;
-    speed?: string;
-    thickness?: number;
-    innerStyle?: React.CSSProperties;
-  };
+type StarBorderProps<T extends React.ElementType = "button"> = React.ComponentPropsWithoutRef<T> & {
+  as?: T;
+  color?: string;
+  speed?: string;
+  thickness?: number;
+  innerStyle?: React.CSSProperties;
+};
 
 export function StarBorder<T extends React.ElementType = "button">({
   as,

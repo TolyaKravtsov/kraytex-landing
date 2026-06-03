@@ -12,13 +12,7 @@ type StatCardProps = {
   revealDelay: number;
 };
 
-export function StatCard({
-  statKey,
-  countTo,
-  prefix,
-  suffix,
-  revealDelay,
-}: StatCardProps) {
+export function StatCard({ statKey, countTo, prefix, suffix, revealDelay }: StatCardProps) {
   const translations = useTranslations("Stats");
 
   return (
@@ -37,13 +31,11 @@ export function StatCard({
           transition: "background 0.2s",
           cursor: "default",
         }}
-        onMouseEnter={(event) => {
-          (event.currentTarget as HTMLDivElement).style.background =
-            "var(--cv-bg)";
+        onMouseEnter={event => {
+          (event.currentTarget as HTMLDivElement).style.background = "var(--cv-bg)";
         }}
-        onMouseLeave={(event) => {
-          (event.currentTarget as HTMLDivElement).style.background =
-            "var(--cv-bg-alt)";
+        onMouseLeave={event => {
+          (event.currentTarget as HTMLDivElement).style.background = "var(--cv-bg-alt)";
         }}
       >
         {/* Number + unit row — always on one line */}

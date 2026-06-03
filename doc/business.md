@@ -22,14 +22,14 @@ Turnaround: **2–5 days from first footage to working detector**.
 
 ## Six capabilities we offer
 
-| # | Capability | Business problem solved |
-|---|-----------|------------------------|
-| 01 | Defect & anomaly detection | Replace manual QA sampling with 100% automated coverage |
-| 02 | Automated visual inspection | Score every unit against an objective standard every shift |
-| 03 | Object & asset tracking | Follow products, parts, or vehicles through a facility in real time |
-| 04 | Process monitoring | Measure throughput, cycle time, and dwell from existing cameras |
-| 05 | OCR & label verification | Read lot codes and serials at speed; catch mismatches before shipment |
-| 06 | Safety & PPE compliance | Detect missing equipment and restricted-zone breaches automatically |
+| #   | Capability                  | Business problem solved                                               |
+| --- | --------------------------- | --------------------------------------------------------------------- |
+| 01  | Defect & anomaly detection  | Replace manual QA sampling with 100% automated coverage               |
+| 02  | Automated visual inspection | Score every unit against an objective standard every shift            |
+| 03  | Object & asset tracking     | Follow products, parts, or vehicles through a facility in real time   |
+| 04  | Process monitoring          | Measure throughput, cycle time, and dwell from existing cameras       |
+| 05  | OCR & label verification    | Read lot codes and serials at speed; catch mismatches before shipment |
+| 06  | Safety & PPE compliance     | Detect missing equipment and restricted-zone breaches automatically   |
 
 ## Industries we can automate
 
@@ -42,17 +42,17 @@ Turnaround: **2–5 days from first footage to working detector**.
 
 ## Tech stack
 
-| Layer | Tool |
-|-------|------|
-| Language | Python 3.12 |
-| Detection model | YOLOv8n (Ultralytics) |
-| Object tracking | ByteTrack (built into Ultralytics) |
-| Frame annotation | Roboflow + SAM3 auto-labeling |
-| Model training | Google Colab (GPU) |
-| Inference / video | OpenCV + YOLO .pt weights |
-| Backend API | FastAPI |
-| Data storage | PostgreSQL + Redis |
-| Deployment | Docker Compose, on-premise |
+| Layer             | Tool                               |
+| ----------------- | ---------------------------------- |
+| Language          | Python 3.12                        |
+| Detection model   | YOLOv8n (Ultralytics)              |
+| Object tracking   | ByteTrack (built into Ultralytics) |
+| Frame annotation  | Roboflow + SAM3 auto-labeling      |
+| Model training    | Google Colab (GPU)                 |
+| Inference / video | OpenCV + YOLO .pt weights          |
+| Backend API       | FastAPI                            |
+| Data storage      | PostgreSQL + Redis                 |
+| Deployment        | Docker Compose, on-premise         |
 
 ## Positioning
 

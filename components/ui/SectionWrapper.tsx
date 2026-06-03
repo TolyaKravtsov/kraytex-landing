@@ -6,18 +6,8 @@ type SectionWrapperProps = {
   className?: string;
 };
 
-export function SectionWrapper({
-  id,
-  children,
-  alt = false,
-  dark = false,
-  className = "",
-}: SectionWrapperProps) {
-  const backgroundColor = dark
-    ? "var(--cv-panel-bg)"
-    : alt
-      ? "var(--cv-bg-alt)"
-      : "var(--cv-bg)";
+export function SectionWrapper({ id, children, alt = false, dark = false, className = "" }: SectionWrapperProps) {
+  const backgroundColor = dark ? "var(--cv-panel-bg)" : alt ? "var(--cv-bg-alt)" : "var(--cv-bg)";
 
   return (
     <section id={id} style={{ backgroundColor }} className={className}>

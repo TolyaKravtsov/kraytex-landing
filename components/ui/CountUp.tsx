@@ -11,17 +11,9 @@ type CountUpProps = {
   style?: React.CSSProperties;
 };
 
-const easeOutExpo = (progress: number) =>
-  progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
+const easeOutExpo = (progress: number) => (progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress));
 
-export function CountUp({
-  from = 0,
-  to,
-  prefix = "",
-  suffix = "",
-  duration = 2000,
-  style,
-}: CountUpProps) {
+export function CountUp({ from = 0, to, prefix = "", suffix = "", duration = 2000, style }: CountUpProps) {
   const [count, setCount] = useState(from);
   const wrapperRef = useRef<HTMLSpanElement>(null);
   const rafRef = useRef<number>(null);
@@ -64,14 +56,8 @@ export function CountUp({
 
   return (
     /* Outer span is sized by the invisible ghost (final value), preventing layout shift */
-    <span
-      ref={wrapperRef}
-      style={{ position: "relative", display: "inline-block", ...style }}
-    >
-      <span
-        style={{ visibility: "hidden", userSelect: "none" }}
-        aria-hidden="true"
-      >
+    <span ref={wrapperRef} style={{ position: "relative", display: "inline-block", ...style }}>
+      <span style={{ visibility: "hidden", userSelect: "none" }} aria-hidden="true">
         {prefix}
         {to}
         {suffix}

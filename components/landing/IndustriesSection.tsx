@@ -52,8 +52,7 @@ export function IndustriesSection() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
             gap: "1px",
             background: "var(--cv-border)",
           }}
@@ -70,13 +69,11 @@ export function IndustriesSection() {
                   transition: "background 0.2s",
                   cursor: "default",
                 }}
-                onMouseEnter={(event) => {
-                  (event.currentTarget as HTMLDivElement).style.background =
-                    "var(--cv-bg)";
+                onMouseEnter={event => {
+                  (event.currentTarget as HTMLDivElement).style.background = "var(--cv-bg)";
                 }}
-                onMouseLeave={(event) => {
-                  (event.currentTarget as HTMLDivElement).style.background =
-                    "var(--cv-bg-alt)";
+                onMouseLeave={event => {
+                  (event.currentTarget as HTMLDivElement).style.background = "var(--cv-bg-alt)";
                 }}
               >
                 <span

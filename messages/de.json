@@ -15,11 +15,7 @@
     "heading2pre": "zur",
     "heading2post": "Erkennung",
     "heading3": "in Tagen.",
-    "rotatingWords": [
-      "schnellen",
-      "präzisen",
-      "zuverlässigen"
-    ],
+    "rotatingWords": ["schnellen", "präzisen", "zuverlässigen"],
     "body": "Wir filmen Ihren Prozess, trainieren ein benutzerdefiniertes Modell mit Ihren Daten und setzen es auf Ihrer Hardware ein – in Tagen, nicht Monaten. Eine Kamera. Echte Ergebnisse. Keine Infrastrukturänderungen.",
     "ctaPrimary": "Lösungen erkunden",
     "ctaSecondary": "Demo anfordern"

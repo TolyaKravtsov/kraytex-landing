@@ -20,44 +20,25 @@ export function useLogoDimensions(
     const containerWidth = containerRef.current?.clientWidth ?? 0;
     const rect = seqRef.current?.getBoundingClientRect?.();
     if (isVertical) {
-      const parentHeight =
-        containerRef.current?.parentElement?.clientHeight ?? 0;
-      if (containerRef.current && parentHeight > 0)
-        containerRef.current.style.height = `${Math.ceil(parentHeight)}px`;
+      const parentHeight = containerRef.current?.parentElement?.clientHeight ?? 0;
+      if (containerRef.current && parentHeight > 0) containerRef.current.style.height = `${Math.ceil(parentHeight)}px`;
       if (rect && rect.height > 0) {
         setSeqHeight(Math.ceil(rect.height));
         setCopyCount(
           Math.max(
             MIN_COPIES,
-            Math.ceil(
-              (containerRef.current?.clientHeight ?? parentHeight) /
-                rect.height,
-            ) + COPY_HEADROOM,
+            Math.ceil((containerRef.current?.clientHeight ?? parentHeight) / rect.height) + COPY_HEADROOM,
           ),
         );
       }
     } else if (rect && rect.width > 0) {
       setSeqWidth(Math.ceil(rect.width));
-      setCopyCount(
-        Math.max(
-          MIN_COPIES,
-          Math.ceil(containerWidth / rect.width) + COPY_HEADROOM,
-        ),
-      );
+      setCopyCount(Math.max(MIN_COPIES, Math.ceil(containerWidth / rect.width) + COPY_HEADROOM));
     }
   }
 
-  useResizeObserver(
-    updateDimensions,
-    [containerRef, seqRef],
-    [logos, gap, logoHeight, isVertical],
-  );
-  useImageLoader(seqRef, updateDimensions, [
-    logos,
-    gap,
-    logoHeight,
-    isVertical,
-  ]);
+  useResizeObserver(updateDimensions, [containerRef, seqRef], [logos, gap, logoHeight, isVertical]);
+  useImageLoader(seqRef, updateDimensions, [logos, gap, logoHeight, isVertical]);
 
   return { seqWidth, seqHeight, copyCount };
 }

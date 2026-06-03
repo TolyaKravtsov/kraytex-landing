@@ -50,10 +50,7 @@ export function TechLogoStrip() {
               whiteSpace: "nowrap" as const,
             }}
           >
-            <Icon
-              size={17}
-              style={{ color: "var(--cv-panel-faint)", flexShrink: 0 }}
-            />
+            <Icon size={17} style={{ color: "var(--cv-panel-faint)", flexShrink: 0 }} />
             {name}
           </span>
         ),

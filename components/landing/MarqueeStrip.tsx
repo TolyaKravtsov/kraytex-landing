@@ -12,10 +12,8 @@ export async function MarqueeStrip() {
         borderTop: "1px solid var(--cv-border)",
         borderBottom: "1px solid var(--cv-border)",
         overflow: "hidden",
-        maskImage:
-          "linear-gradient(90deg, transparent, black 8%, black 92%, transparent)",
-        WebkitMaskImage:
-          "linear-gradient(90deg, transparent, black 8%, black 92%, transparent)",
+        maskImage: "linear-gradient(90deg, transparent, black 8%, black 92%, transparent)",
+        WebkitMaskImage: "linear-gradient(90deg, transparent, black 8%, black 92%, transparent)",
       }}
     >
       <div

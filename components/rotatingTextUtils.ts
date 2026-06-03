@@ -6,15 +6,12 @@ export interface WordElement {
 export function splitIntoCharacters(text: string): string[] {
   if (typeof Intl !== "undefined" && Intl.Segmenter) {
     const segmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
-    return Array.from(segmenter.segment(text), (segment) => segment.segment);
+    return Array.from(segmenter.segment(text), segment => segment.segment);
   }
   return Array.from(text);
 }
 
-export function buildTextElements(
-  currentText: string,
-  splitBy: string,
-): WordElement[] {
+export function buildTextElements(currentText: string, splitBy: string): WordElement[] {
   if (splitBy === "characters") {
     const words = currentText.split(" ");
     return words.map((word, wordIndex) => ({
@@ -47,8 +44,7 @@ export function calcStaggerDelay(
   staggerDuration: number,
 ): number {
   if (staggerFrom === "first") return charIndex * staggerDuration;
-  if (staggerFrom === "last")
-    return (totalChars - 1 - charIndex) * staggerDuration;
+  if (staggerFrom === "last") return (totalChars - 1 - charIndex) * staggerDuration;
   if (staggerFrom === "center") {
     const center = Math.floor(totalChars / 2);
     return Math.abs(center - charIndex) * staggerDuration;

@@ -48,10 +48,7 @@ export function ContactForm() {
 
   const getInputStyle = (fieldName: string): React.CSSProperties => ({
     ...inputBaseStyle,
-    borderBottomColor:
-      focusedField === fieldName
-        ? "var(--cv-accent)"
-        : "var(--cv-border-strong)",
+    borderBottomColor: focusedField === fieldName ? "var(--cv-accent)" : "var(--cv-border-strong)",
   });
 
   return (
@@ -60,11 +57,7 @@ export function ContactForm() {
       style={{ display: "flex", flexDirection: "column", gap: "24px" }}
       noValidate
     >
-      <ContactFormField
-        errorMessage={
-          errors.name ? translations("form.nameRequired") : undefined
-        }
-      >
+      <ContactFormField errorMessage={errors.name ? translations("form.nameRequired") : undefined}>
         <input
           {...register("name")}
           placeholder={translations("form.namePlaceholder")}
@@ -74,11 +67,7 @@ export function ContactForm() {
           aria-invalid={errors.name ? "true" : "false"}
         />
       </ContactFormField>
-      <ContactFormField
-        errorMessage={
-          errors.company ? translations("form.companyRequired") : undefined
-        }
-      >
+      <ContactFormField errorMessage={errors.company ? translations("form.companyRequired") : undefined}>
         <input
           {...register("company")}
           placeholder={translations("form.companyPlaceholder")}

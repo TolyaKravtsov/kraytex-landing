@@ -24,20 +24,15 @@ export function TechSection() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit, minmax(min(100%, 400px), 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 400px), 1fr))",
             gap: "clamp(40px, 6vw, 80px)",
             alignItems: "start",
           }}
         >
           {/* Left column */}
-          <div
-            style={{ display: "flex", flexDirection: "column", gap: "28px" }}
-          >
+          <div style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
             <Reveal>
-              <Eyebrow color="var(--cv-panel-faint)">
-                {translations("eyebrow")}
-              </Eyebrow>
+              <Eyebrow color="var(--cv-panel-faint)">{translations("eyebrow")}</Eyebrow>
             </Reveal>
             <Reveal delay={80}>
               <h2
@@ -77,8 +72,7 @@ export function TechSection() {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns:
-                "repeat(auto-fit, minmax(min(100%, 200px), 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 200px), 1fr))",
               gap: "1px",
               background: "var(--cv-panel-border)",
             }}

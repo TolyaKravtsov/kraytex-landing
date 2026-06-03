@@ -71,8 +71,7 @@ const serviceSchema = {
         itemOffered: {
           "@type": "Service",
           name: "Automated Visual Inspection",
-          description:
-            "Replace manual QA sampling with 100% automated coverage — every unit, every shift.",
+          description: "Replace manual QA sampling with 100% automated coverage — every unit, every shift.",
         },
       },
       {
@@ -98,8 +97,7 @@ const serviceSchema = {
         itemOffered: {
           "@type": "Service",
           name: "OCR & Label Verification",
-          description:
-            "Read serials, lot codes, and labels at speed; catch mismatches before product leaves the dock.",
+          description: "Read serials, lot codes, and labels at speed; catch mismatches before product leaves the dock.",
         },
       },
       {
@@ -118,10 +116,5 @@ const serviceSchema = {
 const schemas = [organizationSchema, websiteSchema, serviceSchema];
 
 export function JsonLd() {
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
-    />
-  );
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }} />;
 }

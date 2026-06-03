@@ -14,7 +14,7 @@ export function TechSpecTable() {
         marginTop: "8px",
       }}
     >
-      {SPEC_KEYS.map((specKey) => (
+      {SPEC_KEYS.map(specKey => (
         <div
           key={specKey}
           style={{

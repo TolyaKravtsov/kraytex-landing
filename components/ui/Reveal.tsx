@@ -10,13 +10,7 @@ type RevealProps = {
   style?: React.CSSProperties;
 };
 
-export function Reveal({
-  children,
-  delay = 0,
-  immediate = false,
-  className = "",
-  style,
-}: RevealProps) {
+export function Reveal({ children, delay = 0, immediate = false, className = "", style }: RevealProps) {
   const elementRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -43,7 +37,7 @@ export function Reveal({
     }
 
     const intersectionObserver = new IntersectionObserver(
-      (entries) => {
+      entries => {
         const firstEntry = entries[0];
         if (firstEntry.isIntersecting) {
           const revealTimer = setTimeout(() => setIsVisible(true), delay);
@@ -62,8 +56,7 @@ export function Reveal({
     };
   }, [delay, immediate]);
 
-  const combinedClassName =
-    `cv-reveal${isVisible ? " in" : ""} ${className}`.trim();
+  const combinedClassName = `cv-reveal${isVisible ? " in" : ""} ${className}`.trim();
 
   return (
     <div

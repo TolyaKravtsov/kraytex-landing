@@ -32,9 +32,7 @@ export function Nav() {
         alignItems: "center",
         background: isScrolled ? "rgba(243, 242, 236, 0.88)" : "transparent",
         backdropFilter: isScrolled ? "blur(12px)" : "none",
-        borderBottom: isScrolled
-          ? "1px solid var(--cv-border)"
-          : "1px solid transparent",
+        borderBottom: isScrolled ? "1px solid var(--cv-border)" : "1px solid transparent",
         transition: "background 0.3s, border-color 0.3s, backdrop-filter 0.3s",
         paddingLeft: "clamp(22px, 5vw, 80px)",
         paddingRight: "clamp(22px, 5vw, 80px)",
@@ -83,11 +81,8 @@ export function Nav() {
         </a>
 
         {/* Links */}
-        <div
-          className="hidden md:flex"
-          style={{ marginLeft: "auto", gap: "36px", alignItems: "center" }}
-        >
-          {navLinks.map((navLink) => (
+        <div className="hidden md:flex" style={{ marginLeft: "auto", gap: "36px", alignItems: "center" }}>
+          {navLinks.map(navLink => (
             <a
               key={navLink.key}
               href={navLink.href}

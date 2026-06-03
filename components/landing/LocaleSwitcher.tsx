@@ -5,10 +5,7 @@ import { usePathname, useRouter } from "@/lib/navigation";
 import { routing } from "@/i18n/routing";
 import { useRef, useState, useEffect } from "react";
 
-const localeConfig: Record<
-  string,
-  { flag: string; nativeName: string; code: string }
-> = {
+const localeConfig: Record<string, { flag: string; nativeName: string; code: string }> = {
   en: { flag: "🇬🇧", nativeName: "English", code: "EN" },
   es: { flag: "🇪🇸", nativeName: "Español", code: "ES" },
   de: { flag: "🇩🇪", nativeName: "Deutsch", code: "DE" },
@@ -26,10 +23,7 @@ export function LocaleSwitcher() {
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
-      if (
-        containerRef.current &&
-        !containerRef.current.contains(event.target as Node)
-      ) {
+      if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
         setIsOpen(false);
       }
     }
@@ -47,7 +41,7 @@ export function LocaleSwitcher() {
   return (
     <div ref={containerRef} style={{ position: "relative" }}>
       <button
-        onClick={() => setIsOpen((prev) => !prev)}
+        onClick={() => setIsOpen(prev => !prev)}
         style={{
           display: "flex",
           alignItems: "center",
@@ -68,13 +62,9 @@ export function LocaleSwitcher() {
         aria-expanded={isOpen}
         aria-label="Select language"
       >
-        <span style={{ fontSize: "13px", lineHeight: 1 }}>
-          {currentConfig.flag}
-        </span>
+        <span style={{ fontSize: "13px", lineHeight: 1 }}>{currentConfig.flag}</span>
         <span>{currentConfig.code}</span>
-        <span style={{ fontSize: "8px", opacity: 0.5, marginLeft: "2px" }}>
-          {isOpen ? "▲" : "▼"}
-        </span>
+        <span style={{ fontSize: "8px", opacity: 0.5, marginLeft: "2px" }}>{isOpen ? "▲" : "▼"}</span>
       </button>
 
       {isOpen && (
@@ -91,7 +81,7 @@ export function LocaleSwitcher() {
             boxShadow: "0 4px 16px rgba(0,0,0,0.08)",
           }}
         >
-          {routing.locales.map((locale) => {
+          {routing.locales.map(locale => {
             const config = localeConfig[locale];
             const isActive = locale === currentLocale;
             return (

@@ -101,8 +101,7 @@ export function DetectionScene() {
           left: "52%",
           width: "80px",
           height: "50px",
-          background:
-            "radial-gradient(ellipse, rgba(249,115,22,0.35) 0%, rgba(249,115,22,0.08) 50%, transparent 70%)",
+          background: "radial-gradient(ellipse, rgba(249,115,22,0.35) 0%, rgba(249,115,22,0.08) 50%, transparent 70%)",
           pointerEvents: "none",
         }}
       />

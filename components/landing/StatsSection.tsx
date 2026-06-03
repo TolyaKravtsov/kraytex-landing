@@ -72,10 +72,7 @@ export function StatsSection() {
         </div>
 
         {/* Stats grid */}
-        <div
-          className="stats-grid"
-          style={{ gap: "1px", background: "var(--cv-border)" }}
-        >
+        <div className="stats-grid" style={{ gap: "1px", background: "var(--cv-border)" }}>
           {STATS.map(({ key: statKey, countTo, prefix, suffix }, statIndex) => (
             <StatCard
               key={statKey}

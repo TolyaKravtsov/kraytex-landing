@@ -15,8 +15,7 @@ export function SolutionsSection() {
       <div
         style={{
           display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
+          gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
           gap: "clamp(40px, 5vw, 80px)",
           alignItems: "start",
         }}
@@ -73,13 +72,11 @@ export function SolutionsSection() {
                   cursor: "default",
                   transition: "background 0.15s",
                 }}
-                onMouseEnter={(event) => {
-                  (event.currentTarget as HTMLDivElement).style.background =
-                    "rgba(31, 79, 208, 0.04)";
+                onMouseEnter={event => {
+                  (event.currentTarget as HTMLDivElement).style.background = "rgba(31, 79, 208, 0.04)";
                 }}
-                onMouseLeave={(event) => {
-                  (event.currentTarget as HTMLDivElement).style.background =
-                    "transparent";
+                onMouseLeave={event => {
+                  (event.currentTarget as HTMLDivElement).style.background = "transparent";
                 }}
               >
                 <span

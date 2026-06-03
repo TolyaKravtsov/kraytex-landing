@@ -10,9 +10,7 @@ function formatTime(totalSeconds: number): string {
   const hours = Math.floor(totalSeconds / 3600);
   const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = totalSeconds % 60;
-  return [hours, minutes, seconds]
-    .map((unit) => String(unit).padStart(2, "0"))
-    .join(":");
+  return [hours, minutes, seconds].map(unit => String(unit).padStart(2, "0")).join(":");
 }
 
 const ACCENT_COLOR = "#1f4fd0";
@@ -57,7 +55,7 @@ export function DetectionVisual() {
 
   useEffect(() => {
     const intervalId = setInterval(() => {
-      setElapsedSeconds((previous) => previous + 1);
+      setElapsedSeconds(previous => previous + 1);
     }, 1000);
     return () => clearInterval(intervalId);
   }, []);
@@ -114,9 +112,7 @@ export function DetectionVisual() {
         />
       ))}
 
-      <DetectionStatusBar
-        timeDisplay={formatTime(INITIAL_SECONDS + elapsedSeconds)}
-      />
+      <DetectionStatusBar timeDisplay={formatTime(INITIAL_SECONDS + elapsedSeconds)} />
       <DetectionScene />
       <DetectionDataBar />
     </div>

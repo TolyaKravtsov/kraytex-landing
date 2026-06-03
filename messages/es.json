@@ -15,11 +15,7 @@
     "heading2pre": "a la",
     "heading2post": "detección",
     "heading3": "en días.",
-    "rotatingWords": [
-      "rápida",
-      "precisa",
-      "fiable"
-    ],
+    "rotatingWords": ["rápida", "precisa", "fiable"],
     "body": "Grabamos tu proceso, entrenamos un modelo personalizado con tus datos y lo desplegamos en tu hardware — en días, no meses. Una cámara. Resultados reales. Sin cambios de infraestructura.",
     "ctaPrimary": "Explorar soluciones",
     "ctaSecondary": "Solicitar demo"

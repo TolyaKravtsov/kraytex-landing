@@ -13,14 +13,14 @@ export function useResizeObserver(
       callback();
       return () => window.removeEventListener("resize", callback);
     }
-    const observers = elements.map((ref) => {
+    const observers = elements.map(ref => {
       if (!ref.current) return null;
       const observer = new ResizeObserver(callback);
       observer.observe(ref.current);
       return observer;
     });
     callback();
-    return () => observers.forEach((observer) => observer?.disconnect());
+    return () => observers.forEach(observer => observer?.disconnect());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [callback, ...dependencies]);
 }
@@ -40,7 +40,7 @@ export function useImageLoader(
     const handleLoad = () => {
       if (--remaining === 0) onLoad();
     };
-    images.forEach((img) => {
+    images.forEach(img => {
       if ((img as HTMLImageElement).complete) {
         handleLoad();
       } else {
@@ -49,7 +49,7 @@ export function useImageLoader(
       }
     });
     return () => {
-      images.forEach((img) => {
+      images.forEach(img => {
         img.removeEventListener("load", handleLoad);
         img.removeEventListener("error", handleLoad);
       });
@@ -83,13 +83,10 @@ export function useAnimationLoop(
         : `translate3d(${-offsetRef.current}px, 0, 0)`;
     }
     const animate = (timestamp: number) => {
-      if (lastTimestampRef.current === null)
-        lastTimestampRef.current = timestamp;
-      const deltaTime =
-        Math.max(0, timestamp - lastTimestampRef.current) / 1000;
+      if (lastTimestampRef.current === null) lastTimestampRef.current = timestamp;
+      const deltaTime = Math.max(0, timestamp - lastTimestampRef.current) / 1000;
       lastTimestampRef.current = timestamp;
-      const target =
-        isHovered && hoverSpeed !== undefined ? hoverSpeed : targetVelocity;
+      const target = isHovered && hoverSpeed !== undefined ? hoverSpeed : targetVelocity;
       const easing = 1 - Math.exp(-deltaTime / SMOOTH_TAU);
       velocityRef.current += (target - velocityRef.current) * easing;
       if (seqSize > 0) {
@@ -110,13 +107,5 @@ export function useAnimationLoop(
       }
       lastTimestampRef.current = null;
     };
-  }, [
-    targetVelocity,
-    seqWidth,
-    seqHeight,
-    isHovered,
-    hoverSpeed,
-    isVertical,
-    trackRef,
-  ]);
+  }, [targetVelocity, seqWidth, seqHeight, isHovered, hoverSpeed, isVertical, trackRef]);
 }

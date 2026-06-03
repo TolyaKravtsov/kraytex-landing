@@ -25,9 +25,7 @@ export function ContactFormSuccess() {
       >
         {translations("successTitle")}
       </div>
-      <div style={{ fontSize: "15px", color: "var(--cv-text-mid)" }}>
-        {translations("successBody")}
-      </div>
+      <div style={{ fontSize: "15px", color: "var(--cv-text-mid)" }}>{translations("successBody")}</div>
     </div>
   );
 }
