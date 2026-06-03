@@ -2,8 +2,6 @@ import { Resend } from "resend";
 import { z } from "zod";
 import { NextResponse } from "next/server";
 
-const resend = new Resend(process.env.RESEND);
-
 const schema = z.object({
   name: z.string().min(1),
   company: z.string().min(1),
@@ -12,6 +10,7 @@ const schema = z.object({
 });
 
 export async function POST(req: Request) {
+  const resend = new Resend(process.env.RESEND);
   const body = await req.json();
   const parsed = schema.safeParse(body);
 
