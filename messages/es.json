@@ -7,45 +7,28 @@
       "industries": "Industrias",
       "technology": "Tecnología"
     },
-    "cta": "Reservar demo"
+    "cta": "Iniciar piloto"
   },
   "Hero": {
-    "eyebrow": "Visión artificial industrial",
-    "heading1": "Del vídeo",
-    "heading2pre": "a la",
-    "heading2post": "detección",
-    "heading3": "en días.",
-    "rotatingWords": ["rápida", "precisa", "fiable"],
-    "body": "Grabamos tu proceso, entrenamos un modelo personalizado con tus datos y lo desplegamos en tu hardware — en días, no meses. Una cámara. Resultados reales. Sin cambios de infraestructura.",
-    "ctaPrimary": "Explorar soluciones",
-    "ctaSecondary": "Solicitar demo"
+    "eyebrow": "En producción",
+    "heading1": "Ver cada defecto.",
+    "heading2pre": "Contar cada unidad.",
+    "heading2post": "en días —",
+    "rotatingWords": ["Integrado", "Directo", "Rápido"],
+    "body": "La mayoría de las líneas cuentan a mano, detectan defectos por muestreo y miden el rendimiento al final del turno — para entonces 3–6 horas de producción defectuosa ya está empaquetada, a veces ya enviada. Cámara entrenada con tu footage, en tu hardware, conectada a tu ERP. En vivo: clasificación de tulipanes, tres días del primer footage al ERP activo. Envíanos diez minutos — te decimos qué detectaríamos antes de fin de semana.",
+    "ctaPrimary": "Envíanos tu footage",
+    "ctaSecondary": "Ver cómo funciona"
   },
   "DemoMarquee": {
     "images": [
-      {
-        "alt": "Agricultural deployment — object detection on produce conveyor"
-      },
-      {
-        "alt": "Agricultural sorting — vision-based grading on the line"
-      },
-      {
-        "alt": "Maintenance prediction — anomaly detected on industrial equipment"
-      },
-      {
-        "alt": "Automotive cut-outs — part presence and position verification"
-      },
-      {
-        "alt": "Automotive warning label — label detection and compliance check"
-      },
-      {
-        "alt": "Display analysis — real-time reading of industrial screens"
-      },
-      {
-        "alt": "Real-time event monitoring — live detection feed on the floor"
-      },
-      {
-        "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure"
-      }
+      { "alt": "Agricultural deployment — object detection on produce conveyor" },
+      { "alt": "Agricultural sorting — vision-based grading on the line" },
+      { "alt": "Maintenance prediction — anomaly detected on industrial equipment" },
+      { "alt": "Automotive cut-outs — part presence and position verification" },
+      { "alt": "Automotive warning label — label detection and compliance check" },
+      { "alt": "Display analysis — real-time reading of industrial screens" },
+      { "alt": "Real-time event monitoring — live detection feed on the floor" },
+      { "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure" }
     ]
   },
   "Marquee": {
@@ -63,107 +46,107 @@
     ]
   },
   "Solutions": {
-    "eyebrow": "Capacidades",
-    "heading": "Lo que podemos construir para usted — concretamente.",
-    "body": "Cada sistema se entrena con sus grabaciones, se valida en su línea y se despliega donde ocurre el trabajo.",
+    "eyebrow": "Lo que construimos",
+    "heading": "Seis problemas que resuelve una sola cámara.",
+    "body": "Cada sistema se entrena con tus grabaciones, se valida en tu línea y se despliega donde ocurre el trabajo. La pregunta es cuál encaja primero en tu línea.",
     "items": {
       "1": {
         "num": "01",
         "title": "Conteo en la línea",
-        "desc": "Contamos cada unidad que pasa por un punto de control — flores, botellas, piezas, palés — desglosado por tipo o clase de color. Funciona 24/7, se reinicia según el horario."
+        "desc": "Cuenta cada unidad que pasa por un punto de control por tipo o clase de color, 24/7 — reemplaza la hoja de cálculo manual de turno."
       },
       "2": {
         "num": "02",
         "title": "Detección de cambio de color",
-        "desc": "Detectamos desviaciones de color en tiempo real: lote de tinte incorrecto, madurez fuera de especificación, recubrimiento inesperado. La alerta aparece antes de que el problema avance en la línea."
+        "desc": "Detecta desviaciones de color en tiempo real antes de que el problema avance por la línea o se convierta en una reclamación del cliente."
       },
       "3": {
         "num": "03",
         "title": "Presencia / ausencia de un objeto",
-        "desc": "Verificamos si un componente, etiqueta, tapa o fijación está en su lugar — o falta. Una cámara reemplaza docenas de inspecciones manuales por turno."
+        "desc": "Confirma que cada componente, etiqueta o fijación está presente en cada unidad — cobertura del 100% de fotogramas, no muestreo puntual."
       },
       "4": {
         "num": "04",
         "title": "Verificación de fijaciones y ensamblaje",
-        "desc": "Controlamos que los tornillos, clips y conectores estén correctamente colocados y en la posición correcta. Ninguna pieza sale sin un fotograma verificado."
+        "desc": "Verifica que los tornillos, clips y conectores estén correctamente colocados en cada unidad, no en cada 50ª — detecta errores de ensamblaje en la línea."
       },
       "5": {
         "num": "05",
         "title": "Detección de defectos y anomalías superficiales",
-        "desc": "Marcamos grietas, arañazos, contaminación y vacíos a velocidad de fotogramas — muy por debajo del umbral que un inspector humano puede detectar con fiabilidad."
+        "desc": "Detecta grietas, arañazos y contaminación a velocidad de línea con un umbral de detección consistente durante todo el turno — sin fatiga, sin deriva."
       },
       "6": {
         "num": "06",
         "title": "Monitoreo de proceso y rendimiento",
-        "desc": "Medimos tiempos de ciclo, tiempos de inactividad y cuellos de botella directamente desde las cámaras existentes. Sin nuevos sensores en el suelo."
+        "desc": "Mide tiempos de ciclo, permanencia y cuellos de botella directamente desde las cámaras existentes — sin nuevos sensores en planta."
       }
     }
   },
   "Stats": {
     "eyebrow": "Lo que entregamos",
-    "heading": "Rápido de construir. Fiable en producción.",
-    "period": "Del piloto a la producción",
+    "heading": "Del primer footage a estar activo en tu planta — en menos de una semana.",
+    "period": "Del footage a la producción",
     "items": {
       "1": {
         "value": "2–5",
         "unit": "días",
-        "label": "Del vídeo al modelo funcional",
-        "desc": "Grabamos tu proceso, extraemos fotogramas, anotamos con asistencia de IA y te entregamos un detector entrenado en la primera semana."
+        "label": "Tiempo de piloto — del footage al detector desplegado",
+        "desc": "Un integrador de sistemas típico presupuesta 4–6 meses para un proyecto de visión — nosotros te entregamos un detector funcional en la primera semana, entrenado con tu footage y ejecutándose en tu hardware."
       },
       "2": {
-        "value": "~400",
-        "unit": "fotogramas",
-        "label": "Tamaño del dataset para el primer modelo",
-        "desc": "Un conjunto reducido de unos pocos cientos de imágenes etiquetadas es suficiente para entrenar un detector inicial fiable para la mayoría de los casos de uso."
+        "value": "10",
+        "unit": "min",
+        "label": "De footage — lo único que necesitamos de ti para empezar",
+        "desc": "Diez minutos de grabación con cualquier cámara — tu teléfono, una cámara IP o una GoPro — es tu único compromiso en esta etapa."
       },
       "3": {
         "value": "<50",
         "unit": "ms",
-        "label": "Inferencia por fotograma",
-        "desc": "YOLOv8n funciona en tiempo real con hardware estándar, lo suficientemente rápido para procesar cada fotograma de un feed de cámara IP en directo."
+        "label": "Cada unidad verificada — sin muestreo, sin lagunas al final del turno",
+        "desc": "Cada unidad verificada en menos de 50 ms — cero muestreo, cada unidad, cada turno, sin excepciones."
       },
       "4": {
         "value": "100%",
         "unit": "local",
-        "label": "Los datos permanecen en las instalaciones",
-        "desc": "Todo el procesamiento se ejecuta en tu hardware. Tu footage y resultados nunca salen de las instalaciones."
+        "label": "Los datos permanecen en tu hardware",
+        "desc": "El modelo se ejecuta en un servidor local dentro de tu red — footage, conteos y anomalías permanecen en las instalaciones, sin necesidad de abrir puertos del firewall."
       }
     }
   },
   "Process": {
     "eyebrow": "Cómo funciona",
-    "heading": "Del footage en bruto a un detector funcional en cuatro pasos.",
+    "heading": "Tu tarea: grabar 10 minutos. La nuestra: todo lo demás.",
     "items": {
       "1": {
         "title": "Grabar",
-        "desc": "3–10 minutos de tu proceso grabados con una cámara existente — misma posición e iluminación que en producción. No se requiere hardware especial."
+        "desc": "Graba 3–10 minutos de tu proceso con cualquier cámara — misma posición e iluminación que en producción. No se requiere hardware especial."
       },
       "2": {
-        "title": "Anotar",
-        "desc": "Extraemos fotogramas del footage y usamos etiquetado automático con IA (Roboflow + SAM) para anotar objetos en horas, no días. Tú revisas; nosotros corregimos los casos límite."
+        "title": "Preparar",
+        "desc": "Extraemos fotogramas y etiquetamos cada objeto que tu línea necesita rastrear — automáticamente, en horas. Ningún trabajo de etiquetado de tu parte."
       },
       "3": {
         "title": "Entrenar",
-        "desc": "Un modelo YOLOv8 personalizado se entrena con tus datos etiquetados en GPU, típicamente ~100 épocas. El resultado es un archivo de pesos .pt ajustado a tus objetos y tolerancias."
+        "desc": "Entrenamos un modelo de detección con tus objetos, tu iluminación y tus patrones de defectos — recibirás métricas de precisión antes de desplegar nada."
       },
       "4": {
         "title": "Desplegar",
-        "desc": "La inferencia se ejecuta localmente en un servidor conectado a tus cámaras. Las detecciones alimentan tu ERP, panel de control o sistema de alertas en tiempo real vía API."
+        "desc": "Los resultados se envían a tu ERP, panel de control o sistema de alertas en tiempo real vía API — sin nube, sin nuevos servidores, sin tiempo de inactividad."
       }
     }
   },
   "Industries": {
     "eyebrow": "Industrias",
-    "heading": "Donde podemos automatizar para ti.",
-    "body": "El mismo pipeline de detección y seguimiento adaptado a tu dominio, entrenado con tus datos y ajustado a tus objetos y tolerancias.",
+    "heading": "Donde tenemos experiencia real o una aplicación concreta.",
+    "body": "El mismo pipeline de detección y seguimiento adaptado a tu dominio — entrenado con tus datos y ajustado a tus objetos y tolerancias.",
     "items": {
       "1": {
         "title": "Agricultura y alimentación",
-        "desc": "Conteo y clasificación de productos en cintas transportadoras, estimación de rendimiento, detección de contaminantes y control de calidad de la cosecha."
+        "desc": "Conteo de productos y clasificación por clase de color en cintas transportadoras, cálculo del delta de rendimiento, detección de contaminantes. Referencia en vivo: conteo de tulipanes con integración ERP en funcionamiento en producción."
       },
       "2": {
         "title": "Fabricación",
-        "desc": "Conteo de productos en líneas de producción, verificación de montaje, detección de defectos superficiales y QA dimensional."
+        "desc": "Verificación de montaje y detección de defectos a velocidad de línea — tornillos, clips, conectores, anomalías de superficie — en cada unidad, no en cada 50ª."
       },
       "3": {
         "title": "Logística y almacenamiento",
@@ -212,15 +195,15 @@
       },
       "2": {
         "title": "Anotación asistida por IA",
-        "desc": "Roboflow + SAM3 etiqueta automáticamente tus fotogramas en una fracción del tiempo del etiquetado manual. Tú revisas; el modelo aprende de tus correcciones."
+        "desc": "El etiquetado automático reduce el tiempo de anotación de semanas a horas. Revisas los casos límite si quieres. La mayoría de los clientes no necesitan hacerlo."
       },
       "3": {
         "title": "Seguimiento estable de objetos",
-        "desc": "ByteTrack asigna a cada objeto un ID único entre fotogramas usando IoU-matching y filtro de Kalman — un producto, un conteo, sin duplicados."
+        "desc": "Cada objeto recibe un ID único entre fotogramas — un producto, un conteo, sin duplicados, incluso en cintas transportadoras rápidas."
       },
       "4": {
         "title": "Se conecta a tus sistemas",
-        "desc": "Backend FastAPI con salidas REST y WebSocket. Conteos y eventos fluyen a tu ERP, MES, panel de control o sistema de alertas en tiempo real."
+        "desc": "Salidas REST y WebSocket. Conteos y eventos fluyen a tu ERP, MES, panel de control o sistema de alertas en tiempo real. Hemos integrado con 1C — podemos conectarnos a lo que sea que ya use tu operación."
       }
     },
     "stack": {
@@ -233,51 +216,43 @@
         "FastAPI",
         "PostgreSQL",
         "Redis",
-        "Docker",
-        "Google Colab"
+        "Docker"
       ]
     }
   },
   "Contact": {
     "eyebrow": "Contacto",
-    "heading1": "Pon tu operación",
-    "headingEm": "bajo el objetivo.",
-    "body": "Envíanos unas líneas sobre tu proceso. Te responderemos con un alcance de piloto y una evaluación realista de lo que la visión puede — y no puede — hacer por ti.",
+    "heading1": "Cuéntenos qué se escapa",
+    "headingEm": "de su línea hoy.",
+    "body": "Describe qué quieres contar, capturar o verificar — y qué ocurre hoy cuando se pasa por alto. Responderemos en un día laborable con un alcance de piloto y una evaluación honesta de si la visión es la herramienta adecuada. Si no lo es, lo diremos. Sin presentaciones de ventas. Sin retainer.",
     "email": "tolyakravtsov@kraytex.com",
     "phone": "+48 500 613 730 · Varsovia",
     "form": {
       "namePlaceholder": "Nombre",
       "companyPlaceholder": "Empresa",
       "emailPlaceholder": "Correo profesional",
-      "messagePlaceholder": "¿Qué te gustaría que la visión detectara?",
-      "submit": "Solicitar demo →",
+      "messagePlaceholder": "P. ej. 'Contamos unidades por color en una cinta transportadora y enviamos totales a nuestro ERP por turno' o 'Verificamos manualmente etiquetas faltantes antes del envío'",
+      "submit": "Definir un piloto →",
+      "submitting": "Enviando…",
       "nameRequired": "El nombre es obligatorio",
       "companyRequired": "La empresa es obligatoria",
       "emailRequired": "El correo profesional es obligatorio",
-      "emailInvalid": "Por favor, introduce un correo válido",
-      "submitting": "Enviando…"
+      "emailInvalid": "Por favor, introduce un correo válido"
     },
     "successTitle": "Gracias — mensaje recibido.",
-    "successBody": "Normalmente respondemos en un día laborable.",
+    "successBody": "Normalmente respondemos en un día laborable con un alcance de piloto.",
     "errorTitle": "Algo salió mal.",
     "errorBody": "Su mensaje no fue enviado. Inténtelo de nuevo o escríbanos directamente a tolyakravtsov@kraytex.com.",
     "errorRetry": "Intentar de nuevo"
   },
   "Footer": {
-    "tagline": "Visión artificial para operaciones industriales que no pueden permitirse errores.",
-    "solutionsTitle": "Soluciones",
+    "tagline": "Modelos de detección entrenados a medida. Construidos desde tu footage. Funcionando en tu hardware en una semana.",
+    "solutionsTitle": "Capacidades",
     "solutionsLinks": {
       "defect": "Detección de defectos",
-      "inspection": "Inspección visual",
-      "tracking": "Seguimiento de activos",
-      "analytics": "Análisis de procesos"
-    },
-    "companyTitle": "Empresa",
-    "companyLinks": {
-      "about": "Acerca de",
-      "research": "Investigación",
-      "careers": "Carreras",
-      "press": "Prensa"
+      "inspection": "Conteo y verificación",
+      "tracking": "Comprobación de color y presencia",
+      "analytics": "Monitoreo de procesos"
     },
     "connectTitle": "Conectar",
     "connectLinks": {
@@ -287,6 +262,6 @@
       "phone": "+48 500 613 730"
     },
     "copyright": "© 2026 KRAYTEX VISION SYSTEMS AG · Varsovia",
-    "legal": "PRIVACIDAD · TÉRMINOS · SEGURIDAD"
+    "legal": "PRIVACIDAD · TÉRMINOS"
   }
 }

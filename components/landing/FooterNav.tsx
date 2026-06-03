@@ -24,8 +24,9 @@ export async function FooterNav() {
   const translations = await getTranslations("Footer");
 
   const solutionKeys = ["defect", "inspection", "tracking", "analytics"] as const;
-  const companyKeys = ["about", "research", "careers", "press"] as const;
-  const connectKeys = ["email", "linkedin", "github", "phone"] as const;
+
+  const email = translations("connectLinks.email");
+  const phone = translations("connectLinks.phone");
 
   return (
     <>
@@ -38,20 +39,21 @@ export async function FooterNav() {
         ))}
       </div>
       <div>
-        <div style={columnTitleStyle}>{translations("companyTitle")}</div>
-        {companyKeys.map(key => (
-          <a key={key} href="#" style={linkStyle}>
-            {translations(`companyLinks.${key}`)}
-          </a>
-        ))}
-      </div>
-      <div>
         <div style={columnTitleStyle}>{translations("connectTitle")}</div>
-        {connectKeys.map(key => (
-          <a key={key} href={key === "email" ? `mailto:${translations("connectLinks.email")}` : "#"} style={linkStyle}>
-            {translations(`connectLinks.${key}`)}
-          </a>
-        ))}
+        <a href={`mailto:${email}`} style={linkStyle}>
+          {email}
+        </a>
+        <a
+          href="https://www.linkedin.com/in/tolyakravtsov/"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={linkStyle}
+        >
+          LinkedIn
+        </a>
+        <a href={`tel:${phone.replace(/\s/g, "")}`} style={linkStyle}>
+          {phone}
+        </a>
       </div>
     </>
   );

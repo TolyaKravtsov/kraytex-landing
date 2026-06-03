@@ -7,45 +7,28 @@
       "industries": "Branchen",
       "technology": "Technologie"
     },
-    "cta": "Demo buchen"
+    "cta": "Pilot starten"
   },
   "Hero": {
-    "eyebrow": "Industrielles Computer Vision",
-    "heading1": "Vom Videomaterial",
-    "heading2pre": "zur",
-    "heading2post": "Erkennung",
-    "heading3": "in Tagen.",
-    "rotatingWords": ["schnellen", "präzisen", "zuverlässigen"],
-    "body": "Wir filmen Ihren Prozess, trainieren ein benutzerdefiniertes Modell mit Ihren Daten und setzen es auf Ihrer Hardware ein – in Tagen, nicht Monaten. Eine Kamera. Echte Ergebnisse. Keine Infrastrukturänderungen.",
-    "ctaPrimary": "Lösungen erkunden",
-    "ctaSecondary": "Demo anfordern"
+    "eyebrow": "Bereits im Einsatz",
+    "heading1": "Jeden Defekt sehen.",
+    "heading2pre": "Jede Einheit zählen.",
+    "heading2post": "in Tagen —",
+    "rotatingWords": ["Integriert", "Live", "Schnell"],
+    "body": "Die meisten Linien zählen von Hand, prüfen Qualität per Stichprobe und messen den Durchsatz am Schichtende — zu diesem Zeitpunkt sind 3–6 Stunden Ausschuss bereits verpackt, manchmal schon ausgeliefert. Kamera auf Ihren Aufnahmen trainiert, auf Ihrer Hardware, verbunden mit Ihrem ERP. Live: Tulpensortierung, drei Tage vom ersten Material bis zum ERP-Push. Schicken Sie uns zehn Minuten Aufnahmen — bis Ende der Woche sagen wir Ihnen genau, was wir erfassen würden.",
+    "ctaPrimary": "Schicken Sie uns Ihr Videomaterial",
+    "ctaSecondary": "So funktioniert es"
   },
   "DemoMarquee": {
     "images": [
-      {
-        "alt": "Agricultural deployment — object detection on produce conveyor"
-      },
-      {
-        "alt": "Agricultural sorting — vision-based grading on the line"
-      },
-      {
-        "alt": "Maintenance prediction — anomaly detected on industrial equipment"
-      },
-      {
-        "alt": "Automotive cut-outs — part presence and position verification"
-      },
-      {
-        "alt": "Automotive warning label — label detection and compliance check"
-      },
-      {
-        "alt": "Display analysis — real-time reading of industrial screens"
-      },
-      {
-        "alt": "Real-time event monitoring — live detection feed on the floor"
-      },
-      {
-        "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure"
-      }
+      { "alt": "Agricultural deployment — object detection on produce conveyor" },
+      { "alt": "Agricultural sorting — vision-based grading on the line" },
+      { "alt": "Maintenance prediction — anomaly detected on industrial equipment" },
+      { "alt": "Automotive cut-outs — part presence and position verification" },
+      { "alt": "Automotive warning label — label detection and compliance check" },
+      { "alt": "Display analysis — real-time reading of industrial screens" },
+      { "alt": "Real-time event monitoring — live detection feed on the floor" },
+      { "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure" }
     ]
   },
   "Marquee": {
@@ -63,111 +46,111 @@
     ]
   },
   "Solutions": {
-    "eyebrow": "Möglichkeiten",
-    "heading": "Was wir konkret umsetzen können.",
-    "body": "Jedes System wird auf Ihren Aufnahmen trainiert, an Ihrer Linie validiert und dort eingesetzt, wo die Arbeit stattfindet.",
+    "eyebrow": "Was wir bauen",
+    "heading": "Sechs Probleme, die eine Kamera löst.",
+    "body": "Jedes System wird auf Ihren Aufnahmen trainiert, an Ihrer Linie validiert und dort eingesetzt, wo die Arbeit stattfindet. Die Frage ist, welches zuerst auf Ihre Linie passt.",
     "items": {
       "1": {
         "num": "01",
         "title": "Zählen an der Linie",
-        "desc": "Zählt jede Einheit, die einen Kontrollpunkt passiert — Blumen, Flaschen, Teile, Paletten — aufgeteilt nach Typ oder Farbklasse. Läuft 24/7, Reset nach Zeitplan."
+        "desc": "Zählt jede Einheit an einem Kontrollpunkt nach Typ oder Farbklasse, 24/7 — ersetzt die manuelle Schichttabelle."
       },
       "2": {
         "num": "02",
         "title": "Farbänderungserkennung",
-        "desc": "Farbabweichungen werden in Echtzeit erkannt: falsche Farbstoffcharge, abweichende Reife, unerwartete Beschichtung. Der Alarm kommt, bevor das Problem die Linie verlässt."
+        "desc": "Erkennt Farbabweichungen in Echtzeit, bevor das Problem die Linie verlässt oder zur Kundenbeschwerde wird."
       },
       "3": {
         "num": "03",
         "title": "Anwesenheit / Abwesenheit eines Objekts",
-        "desc": "Prüft, ob ein Bauteil, Etikett, Deckel oder Verbindungselement vorhanden ist — oder fehlt. Eine Kamera ersetzt Dutzende manueller Stichproben pro Schicht."
+        "desc": "Prüft, ob jedes Bauteil, Etikett oder Verbindungselement vorhanden ist — 100 % Frame-Abdeckung statt Stichprobenkontrollen."
       },
       "4": {
         "num": "04",
         "title": "Befestigungs- und Montageverifikation",
-        "desc": "Kontrolliert, ob Schrauben, Clips und Stecker korrekt und an der richtigen Position sitzen. Kein Teil verlässt die Linie ohne verifizierten Frame."
+        "desc": "Prüft, ob Schrauben, Clips und Stecker an jeder Einheit korrekt sitzen — nicht nur bei jeder 50. — und erkennt Montagefehler direkt an der Linie."
       },
       "5": {
         "num": "05",
         "title": "Defekt- und Oberflächenanomalieerkennung",
-        "desc": "Risse, Kratzer, Verunreinigungen und Hohlräume werden mit Bildrate erkannt — weit unterhalb der Schwelle, die ein menschlicher Prüfer zuverlässig erkennen kann."
+        "desc": "Markiert Risse, Kratzer und Verunreinigungen mit Liniengeschwindigkeit — konstante Erkennungsschwelle über die gesamte Schicht, keine Ermüdung, kein Nachlassen."
       },
       "6": {
         "num": "06",
         "title": "Prozess- und Durchsatzüberwachung",
-        "desc": "Zykluszeiten, Stillstandszeiten und Engpässe direkt aus vorhandenen Kamerafeeds messen — ohne neue Sensoren auf dem Boden."
+        "desc": "Misst Zykluszeiten, Verweilzeiten und Engpässe direkt aus vorhandenen Kamerafeeds — keine neuen Sensoren auf dem Boden."
       }
     }
   },
   "Stats": {
     "eyebrow": "Was wir liefern",
-    "heading": "Schnell aufzubauen. Zuverlässig im Betrieb.",
-    "period": "Vom Pilot zur Produktion",
+    "heading": "Vom ersten Videomaterial bis live auf Ihrem Boden — in unter einer Woche.",
+    "period": "Von Video zur Produktion",
     "items": {
       "1": {
         "value": "2–5",
         "unit": "Tage",
-        "label": "Vom Videomaterial zum funktionierenden Modell",
-        "desc": "Wir zeichnen Ihren Prozess auf, extrahieren Frames, annotieren mit KI-Unterstützung und übergeben Ihnen in der ersten Woche einen trainierten Detektor."
+        "label": "Pilotlaufzeit — von Videomaterial zu bereitgestelltem Detektor",
+        "desc": "Ein typischer Systemintegrator kalkuliert 4–6 Monate für ein Vision-Projekt — wir übergeben Ihnen in der ersten Woche einen funktionierenden Detektor, trainiert auf Ihrem Videomaterial, laufend auf Ihrer Hardware."
       },
       "2": {
-        "value": "~400",
-        "unit": "Frames",
-        "label": "Datensatzgröße für das erste Modell",
-        "desc": "Ein fokussierter Satz von einigen hundert beschrifteten Bildern reicht aus, um für die meisten Anwendungsfälle einen zuverlässigen ersten Detektor zu trainieren."
+        "value": "10",
+        "unit": "Min.",
+        "label": "Videomaterial — das Einzige, was wir von Ihnen zum Start brauchen",
+        "desc": "Zehn Minuten Aufnahme mit einer beliebigen Kamera — Ihr Telefon, eine IP-Kamera oder eine GoPro — das ist Ihr gesamter Aufwand in dieser Phase."
       },
       "3": {
         "value": "<50",
         "unit": "ms",
-        "label": "Inferenz pro Frame",
-        "desc": "YOLOv8n läuft in Echtzeit auf Standard-Hardware — schnell genug, um jeden Frame eines Live-IP-Kamera-Feeds zu verarbeiten."
+        "label": "Jede Einheit geprüft — kein Sampling, keine Schichtendlücken",
+        "desc": "Jede Einheit geprüft in unter 50 ms — kein Sampling, jede Einheit, jede Schicht, ohne Ausnahme."
       },
       "4": {
         "value": "100%",
         "unit": "lokal",
-        "label": "Daten bleiben vor Ort",
-        "desc": "Alle Verarbeitungen laufen auf Ihrer Hardware. Ihre Aufnahmen und Ergebnisse verlassen die Anlage nie."
+        "label": "Daten bleiben auf Ihrer Hardware",
+        "desc": "Das Modell läuft auf einem lokalen Server in Ihrem Netzwerk — Aufnahmen, Zählungen und Anomalien bleiben vor Ort, keine Firewall-Ports erforderlich."
       }
     }
   },
   "Process": {
     "eyebrow": "So funktioniert es",
-    "heading": "Vom Rohmaterial zum funktionierenden Detektor in vier Schritten.",
+    "heading": "Ihre Aufgabe: 10 Minuten filmen. Unsere Aufgabe: alles andere.",
     "items": {
       "1": {
         "title": "Filmen",
-        "desc": "3–10 Minuten Ihres Prozesses, aufgezeichnet mit einer vorhandenen Kamera — gleiche Position und Beleuchtung wie in der Produktion. Keine spezielle Hardware erforderlich."
+        "desc": "3–10 Minuten Ihres Prozesses mit einer beliebigen Kamera — gleicher Winkel und gleiche Beleuchtung wie in der Produktion. Keine spezielle Hardware erforderlich."
       },
       "2": {
-        "title": "Annotieren",
-        "desc": "Wir extrahieren Frames aus dem Videomaterial und verwenden KI-gestützte automatische Beschriftung (Roboflow + SAM), um Objekte in Stunden statt Tagen zu annotieren. Sie überprüfen; wir korrigieren Grenzfälle."
+        "title": "Vorbereiten",
+        "desc": "Wir extrahieren Frames und beschriften jedes Objekt, das Ihre Linie verfolgen muss — automatisch, in Stunden. Keine Beschriftungsarbeit auf Ihrer Seite."
       },
       "3": {
         "title": "Trainieren",
-        "desc": "Ein benutzerdefiniertes YOLOv8-Modell wird auf Ihren beschrifteten Daten auf GPU trainiert — typischerweise ~100 Epochen. Das Ergebnis ist eine .pt-Gewichtsdatei, die auf Ihre spezifischen Objekte und Toleranzen abgestimmt ist."
+        "desc": "Wir trainieren ein Erkennungsmodell auf Ihre Objekte, Ihre Beleuchtung und Ihre Defektmuster — Sie erhalten Genauigkeitswerte, bevor wir irgendetwas einsetzen."
       },
       "4": {
         "title": "Einsetzen",
-        "desc": "Die Inferenz läuft vor Ort auf einem lokalen Server, der mit Ihren Kameras verbunden ist. Erkennungen werden über API in Echtzeit in Ihr ERP, Dashboard oder Alarmsystem eingespeist."
+        "desc": "Ergebnisse werden in Echtzeit über API an Ihr ERP, Dashboard oder Alarmsystem übermittelt — keine Cloud, keine neuen Server, keine Ausfallzeit."
       }
     }
   },
   "Industries": {
     "eyebrow": "Branchen",
-    "heading": "Wo wir für Sie automatisieren können.",
+    "heading": "Wo wir echte Erfahrung haben oder eine konkrete Anwendung.",
     "body": "Dieselbe Erkennungs- und Tracking-Pipeline, angepasst an Ihre Domäne — trainiert auf Ihren Daten, abgestimmt auf Ihre Objekte und Toleranzen.",
     "items": {
       "1": {
         "title": "Landwirtschaft & Lebensmittel",
-        "desc": "Zählung und Klassifizierung von Produkten auf Förderbändern, Ertragsschätzung, Kontaminationserkennung und Ernte-Qualitätskontrolle."
+        "desc": "Produktzählung und Farbklassen-Sortierung auf Förderbändern, Ertragsberechnung, Kontaminationserkennung. Live-Referenz: Tulpenzählung mit ERP-Integration in Produktion."
       },
       "2": {
         "title": "Fertigung",
-        "desc": "Produktzählung auf Produktionslinien, Montageverifizierung, Oberflächendefekterkennung und dimensionale QA."
+        "desc": "Montageverifikation und Defekterkennung mit Liniengeschwindigkeit — Schrauben, Clips, Verbindungselemente, Oberflächenanomalien — bei jeder Einheit, nicht bei jeder 50."
       },
       "3": {
         "title": "Logistik & Lagerung",
-        "desc": "Paket- und Palettenzählung, Schadenbewertung beim Eingang, Durchsatzüberwachung an Ladedocks."
+        "desc": "Paket- und Palettenzählung, Schadenbewertung beim Wareneingang, Durchsatzüberwachung an Ladedocks."
       },
       "4": {
         "title": "Bauwesen & Sicherheit",
@@ -212,15 +195,15 @@
       },
       "2": {
         "title": "KI-gestützte Annotation",
-        "desc": "Roboflow + SAM3 beschriftet Ihre Frames automatisch in einem Bruchteil der Zeit manueller Beschriftung. Sie überprüfen; das Modell lernt aus Ihren Korrekturen."
+        "desc": "Auto-Beschriftung reduziert die Annotationszeit von Wochen auf Stunden. Sie überprüfen Randfälle, wenn Sie möchten. Die meisten Kunden müssen es nicht."
       },
       "3": {
         "title": "Stabiles Objekt-Tracking",
-        "desc": "ByteTrack weist jedem Objekt über Frames hinweg eine eindeutige ID zu, mittels IoU-Matching und Kalman-Filter — ein Produkt, eine Zählung, keine Duplikate."
+        "desc": "Jedes Objekt erhält eine eindeutige ID über Frames hinweg — ein Produkt, eine Zählung, keine Duplikate, auch auf schnellen Förderbändern."
       },
       "4": {
         "title": "Verbindet sich mit Ihren Systemen",
-        "desc": "FastAPI-Backend mit REST- und WebSocket-Ausgaben. Zählungen und Ereignisse fließen in Echtzeit in Ihr ERP, MES, Dashboard oder Alarmsystem."
+        "desc": "REST- und WebSocket-Ausgaben. Zählungen und Ereignisse fließen in Echtzeit in Ihr ERP, MES, Dashboard oder Alarmsystem. Wir haben mit 1C integriert — wir können uns mit allem verbinden, was Ihr Betrieb bereits nutzt."
       }
     },
     "stack": {
@@ -233,53 +216,45 @@
         "FastAPI",
         "PostgreSQL",
         "Redis",
-        "Docker",
-        "Google Colab"
+        "Docker"
       ]
     }
   },
   "Contact": {
     "eyebrow": "Kontakt",
-    "heading1": "Stellen Sie Ihren Betrieb",
-    "headingEm": "unter die Lupe.",
-    "body": "Schreiben Sie uns ein paar Zeilen über Ihre Anlage. Wir melden uns mit einem Pilot-Umfang und einer realistischen Einschätzung, was Vision leisten kann — und was nicht.",
+    "heading1": "Sagen Sie uns, was Ihrer Linie",
+    "headingEm": "täglich durchschlüpft.",
+    "body": "Beschreiben Sie, was Sie zählen, abfangen oder prüfen möchten — und was passiert, wenn es heute übersehen wird. Wir melden uns innerhalb eines Werktages mit einem Pilotumfang und einer ehrlichen Einschätzung, ob Vision das richtige Werkzeug ist. Wenn nicht, sagen wir es. Kein Sales-Deck. Kein Vertrag.",
     "email": "tolyakravtsov@kraytex.com",
     "phone": "+48 500 613 730 · Warschau",
     "form": {
       "namePlaceholder": "Name",
       "companyPlaceholder": "Unternehmen",
       "emailPlaceholder": "Geschäftliche E-Mail",
-      "messagePlaceholder": "Was soll die Kamera erkennen?",
-      "submit": "Demo anfordern →",
+      "messagePlaceholder": "Z. B. 'Wir zählen Einheiten nach Farbe auf einem Förderband und übertragen Totals in unser ERP pro Schicht' oder 'Wir prüfen fehlende Etiketten vor dem Versand von Hand'",
+      "submit": "Pilot skizzieren →",
+      "submitting": "Wird gesendet…",
       "nameRequired": "Name ist erforderlich",
       "companyRequired": "Unternehmen ist erforderlich",
       "emailRequired": "Geschäftliche E-Mail ist erforderlich",
-      "emailInvalid": "Bitte geben Sie eine gültige E-Mail ein",
-      "submitting": "Wird gesendet…"
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail ein"
     },
     "successTitle": "Danke — Nachricht erhalten.",
-    "successBody": "Wir antworten normalerweise innerhalb eines Werktages.",
+    "successBody": "Wir antworten in der Regel innerhalb eines Werktages mit einem Pilotumfang.",
     "errorTitle": "Etwas ist schiefgelaufen.",
     "errorBody": "Ihre Nachricht wurde nicht gesendet. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt an tolyakravtsov@kraytex.com.",
     "errorRetry": "Erneut versuchen"
   },
   "Footer": {
-    "tagline": "Computer Vision für industrielle Betriebe, die sich keine Fehler leisten können.",
-    "solutionsTitle": "Lösungen",
+    "tagline": "Individuell trainierte Erkennungsmodelle. Aus Ihrem Videomaterial. Auf Ihrer Hardware — in einer Woche.",
+    "solutionsTitle": "Funktionen",
     "solutionsLinks": {
       "defect": "Defekterkennung",
-      "inspection": "Sichtprüfung",
-      "tracking": "Asset-Tracking",
-      "analytics": "Prozessanalyse"
+      "inspection": "Zählung & Prüfung",
+      "tracking": "Farb- & Anwesenheitsprüfungen",
+      "analytics": "Prozessüberwachung"
     },
-    "companyTitle": "Unternehmen",
-    "companyLinks": {
-      "about": "Über uns",
-      "research": "Forschung",
-      "careers": "Karriere",
-      "press": "Presse"
-    },
-    "connectTitle": "Verbinden",
+    "connectTitle": "Kontakt",
     "connectLinks": {
       "email": "tolyakravtsov@kraytex.com",
       "linkedin": "LinkedIn",
@@ -287,6 +262,6 @@
       "phone": "+48 500 613 730"
     },
     "copyright": "© 2026 KRAYTEX VISION SYSTEMS AG · Warschau",
-    "legal": "DATENSCHUTZ · AGB · SICHERHEIT"
+    "legal": "DATENSCHUTZ · IMPRESSUM"
   }
 }

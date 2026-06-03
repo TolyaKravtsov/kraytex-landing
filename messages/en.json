@@ -7,18 +7,17 @@
       "industries": "Industries",
       "technology": "Technology"
     },
-    "cta": "Book a demo"
+    "cta": "Start a pilot"
   },
   "Hero": {
-    "eyebrow": "Industrial computer vision",
-    "heading1": "From footage",
-    "heading2pre": "to",
-    "heading2post": "detection",
-    "heading3": "in days.",
-    "rotatingWords": ["fast", "accurate", "reliable"],
-    "body": "We film your process, train a custom model on your data, and deploy it on your hardware — in days, not months. One camera. Real results. No infrastructure changes.",
-    "ctaPrimary": "Explore solutions",
-    "ctaSecondary": "Request a demo"
+    "eyebrow": "Running in production",
+    "heading1": "See every defect.",
+    "heading2pre": "Count every unit.",
+    "heading2post": "in days —",
+    "rotatingWords": ["Integrated", "Live", "Fast"],
+    "body": "Most lines count by hand, catch defects by sampling, and measure throughput at shift end — by which point 3–6 hours of bad output is already packaged, sometimes shipped. Camera trained on your footage, on your hardware, connected to your ERP. Live: tulip grading line, three days from first footage to ERP push. Send us ten minutes — we'll tell you what we'd catch by end of week.",
+    "ctaPrimary": "Send us your footage",
+    "ctaSecondary": "See how it works"
   },
   "DemoMarquee": {
     "images": [
@@ -47,111 +46,111 @@
     ]
   },
   "Solutions": {
-    "eyebrow": "Capabilities",
-    "heading": "What we can build for you — concretely.",
-    "body": "Each system is trained on your footage, validated on your line, and deployed where the work happens.",
+    "eyebrow": "What we build",
+    "heading": "Six problems one camera solves.",
+    "body": "Each system is trained on your footage, validated on your line, and deployed where the work happens. The question is which one fits your line first.",
     "items": {
       "1": {
         "num": "01",
         "title": "Counting on the line",
-        "desc": "Count every unit passing a checkpoint — flowers, bottles, parts, pallets — split by type or colour class. Runs 24/7, resets on schedule."
+        "desc": "Counts every unit passing a checkpoint by type or colour class, 24/7 — replaces the manual shift spreadsheet."
       },
       "2": {
         "num": "02",
         "title": "Colour change detection",
-        "desc": "Catch colour deviations in real time: wrong dye batch, off-spec ripeness, unexpected coating. The flag goes up before the problem moves downstream."
+        "desc": "Catches colour deviations in real time before the problem moves downstream or becomes a customer complaint."
       },
       "3": {
         "num": "03",
         "title": "Presence / absence of an object",
-        "desc": "Confirm a component, label, cap, or fastener is there — or is missing. One camera replaces dozens of manual spot-checks per shift."
+        "desc": "Confirms every component, label, or fastener is present on every unit — 100% frame coverage, not spot sampling."
       },
       "4": {
         "num": "04",
         "title": "Fastener & assembly verification",
-        "desc": "Verify that bolts, clips, and connectors are seated correctly and in the right position. No part ships without a verified frame."
+        "desc": "Verifies bolts, clips, and connectors are correctly seated on every unit, not every 50th — catches assembly errors at the line."
       },
       "5": {
         "num": "05",
         "title": "Defect & surface anomaly detection",
-        "desc": "Flag cracks, scratches, contamination, and voids at frame rate — well below the threshold a human inspector can reliably catch."
+        "desc": "Flags cracks, scratches, and contamination at line speed with consistent detection threshold across the whole shift — no fatigue, no drift."
       },
       "6": {
         "num": "06",
         "title": "Process & throughput monitoring",
-        "desc": "Measure cycle time, dwell, and bottlenecks directly from existing camera feeds. No new sensors on the floor."
+        "desc": "Measures cycle time, dwell, and bottlenecks directly from existing camera feeds — no new sensors on the floor."
       }
     }
   },
   "Stats": {
     "eyebrow": "What we deliver",
-    "heading": "Fast to build. Reliable to run.",
-    "period": "From pilot to production",
+    "heading": "From first footage to live on your floor — in under a week.",
+    "period": "From footage to production",
     "items": {
       "1": {
         "value": "2–5",
         "unit": "days",
-        "label": "From footage to working model",
-        "desc": "We record your process, extract frames, annotate with AI assistance, and hand you a trained detector within the first week."
+        "label": "Pilot turnaround — footage to deployed detector",
+        "desc": "A typical system integrator quotes 4–6 months for a vision project — we hand you a working detector in the first week, trained on your footage, running on your hardware."
       },
       "2": {
-        "value": "~400",
-        "unit": "frames",
-        "label": "Dataset size for first model",
-        "desc": "A focused set of a few hundred labeled images is enough to train a reliable initial detector for most use cases."
+        "value": "10",
+        "unit": "min",
+        "label": "Of footage — the only thing we ask from you to start",
+        "desc": "Ten minutes of recording from any camera — your phone, an IP camera, or a GoPro — is your entire commitment at this stage."
       },
       "3": {
         "value": "<50",
         "unit": "ms",
-        "label": "Inference per frame",
-        "desc": "YOLOv8n runs in real time on standard hardware — fast enough to process every frame from a live IP camera feed."
+        "label": "Every unit checked — no sampling, no end-of-shift gaps",
+        "desc": "Every unit checked in under 50ms — zero sampling, every unit, every shift, no exceptions."
       },
       "4": {
         "value": "100%",
         "unit": "local",
-        "label": "Data stays on-premise",
-        "desc": "All processing runs on your hardware. Your footage and results never leave the facility."
+        "label": "Data stays on your hardware",
+        "desc": "The model runs on a local server inside your network — footage, counts, and anomalies stay on-premise, no firewall ports needed."
       }
     }
   },
   "Process": {
     "eyebrow": "How it works",
-    "heading": "From raw footage to a working detector in four steps.",
+    "heading": "Your job: film 10 minutes. Our job: everything else.",
     "items": {
       "1": {
         "title": "Film",
-        "desc": "3–10 minutes of your process recorded with an existing camera — same position and lighting as production. No special hardware required."
+        "desc": "Film 3–10 minutes of your process with any camera — same angle and lighting as production. No special hardware required."
       },
       "2": {
-        "title": "Annotate",
-        "desc": "We extract frames from the footage and use AI-powered auto-labeling (Roboflow + SAM) to annotate objects in hours, not days. You review; we correct edge cases."
+        "title": "Label",
+        "desc": "We extract frames and label every object your line needs to track — automatically, in hours. No labeling work on your end."
       },
       "3": {
         "title": "Train",
-        "desc": "A custom YOLOv8 model is trained on your labeled data on GPU — typically ~100 epochs. The result is a .pt weights file tuned to your specific objects and tolerances."
+        "desc": "We train a detection model on your objects, your lighting, and your defect patterns — you get accuracy benchmarks before we deploy anything."
       },
       "4": {
         "title": "Deploy",
-        "desc": "Inference runs on-premise on a local server connected to your cameras. Detections feed your ERP, dashboard, or alerting system in real time via API."
+        "desc": "Results push to your ERP, dashboard, or alerting system in real time via API — no cloud, no new servers, no downtime."
       }
     }
   },
   "Industries": {
     "eyebrow": "Industries",
-    "heading": "Where we can automate for you.",
+    "heading": "Where we have real track record or a concrete application.",
     "body": "The same detection and tracking pipeline adapted to your domain — trained on your data, tuned to your objects and tolerances.",
     "items": {
       "1": {
         "title": "Agriculture & Food",
-        "desc": "Produce counting and grading on conveyors, yield estimation, contaminant detection, and harvest quality control."
+        "desc": "Produce counting and colour-class grading on conveyors, yield delta calculation, contaminant detection. Live reference: tulip counting with ERP integration running in production."
       },
       "2": {
         "title": "Manufacturing",
-        "desc": "Product counting on production lines, assembly verification, surface defect detection, and dimensional QA."
+        "desc": "Assembly verification and defect detection at line speed — bolts, clips, connectors, surface anomalies — on every unit, not every 50th."
       },
       "3": {
         "title": "Logistics & Warehousing",
-        "desc": "Parcel and pallet counting, damage assessment at intake, throughput monitoring at dock doors."
+        "desc": "Parcel and pallet counting, damage flagging at dock intake, throughput monitoring at dock doors."
       },
       "4": {
         "title": "Construction & Safety",
@@ -196,15 +195,15 @@
       },
       "2": {
         "title": "AI-assisted annotation",
-        "desc": "Roboflow + SAM3 auto-labels your frames in a fraction of the time manual labeling takes. You review; the model learns from your corrections."
+        "desc": "Auto-labeling cuts annotation time from weeks to hours. You review edge cases if you want to. Most customers don't need to."
       },
       "3": {
         "title": "Stable object tracking",
-        "desc": "ByteTrack assigns each object a unique ID across frames using IoU matching and a Kalman filter — one product, one count, no duplicates."
+        "desc": "Each object gets a unique ID across frames — one product, one count, no duplicates, even on fast-moving conveyors."
       },
       "4": {
         "title": "Connects to your systems",
-        "desc": "FastAPI backend with REST and WebSocket outputs. Counts and events flow to your ERP, MES, dashboard, or alerting system in real time."
+        "desc": "REST and WebSocket outputs. Counts and events flow to your ERP, MES, dashboard, or alerting system in real time. We have integrated with 1C — we can connect to whatever your operation already runs."
       }
     },
     "stack": {
@@ -217,24 +216,23 @@
         "FastAPI",
         "PostgreSQL",
         "Redis",
-        "Docker",
-        "Google Colab"
+        "Docker"
       ]
     }
   },
   "Contact": {
     "eyebrow": "Contact",
-    "heading1": "Put your operation",
-    "headingEm": "under the lens.",
-    "body": "Send us a few lines about your line. We'll come back with a pilot scope and a realistic read on what vision can — and can't — do for you.",
+    "heading1": "Tell us what's slipping past",
+    "headingEm": "your line today.",
+    "body": "Describe what you want to count, catch, or verify — and what happens today when it's missed. We'll come back within one business day with a pilot scope and an honest read on whether vision is the right tool. If it isn't, we'll say so. No sales deck. No retainer.",
     "email": "tolyakravtsov@kraytex.com",
     "phone": "+48 500 613 730 · Warsaw",
     "form": {
       "namePlaceholder": "Name",
       "companyPlaceholder": "Company",
       "emailPlaceholder": "Work email",
-      "messagePlaceholder": "What would you like vision to catch?",
-      "submit": "Request a demo →",
+      "messagePlaceholder": "E.g. 'we count units by colour on a conveyor and push totals to our ERP each shift' or 'we catch missing labels before dispatch by hand'",
+      "submit": "Scope a pilot →",
       "submitting": "Sending…",
       "nameRequired": "Name is required",
       "companyRequired": "Company is required",
@@ -242,26 +240,19 @@
       "emailInvalid": "Please enter a valid email"
     },
     "successTitle": "Thanks — message received.",
-    "successBody": "We typically reply within one business day.",
+    "successBody": "We typically reply within one business day with a pilot scope.",
     "errorTitle": "Something went wrong.",
     "errorBody": "Your message wasn't sent. Please try again or email us directly at tolyakravtsov@kraytex.com.",
     "errorRetry": "Try again"
   },
   "Footer": {
-    "tagline": "Computer vision for industrial operations that can't afford to miss.",
-    "solutionsTitle": "Solutions",
+    "tagline": "Custom-trained detection models. Built from your footage. Running on your hardware in one week.",
+    "solutionsTitle": "Capabilities",
     "solutionsLinks": {
       "defect": "Defect detection",
-      "inspection": "Visual inspection",
-      "tracking": "Asset tracking",
-      "analytics": "Process analytics"
-    },
-    "companyTitle": "Company",
-    "companyLinks": {
-      "about": "About",
-      "research": "Research",
-      "careers": "Careers",
-      "press": "Press"
+      "inspection": "Counting & verification",
+      "tracking": "Colour & presence checks",
+      "analytics": "Process monitoring"
     },
     "connectTitle": "Connect",
     "connectLinks": {
@@ -271,6 +262,6 @@
       "phone": "+48 500 613 730"
     },
     "copyright": "© 2026 KRAYTEX VISION SYSTEMS AG · Warsaw",
-    "legal": "PRIVACY · TERMS · SECURITY"
+    "legal": "PRIVACY · TERMS"
   }
 }
