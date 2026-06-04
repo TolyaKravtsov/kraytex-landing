@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE_URL = "https://kraytex.io";
+const SITE_URL = "https://kraytex.com";
 const locales = ["en", "es", "de", "uk", "ru"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

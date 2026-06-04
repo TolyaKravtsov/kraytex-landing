@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 
-export const SITE_URL = "https://kraytex.io";
+export const SITE_URL = "https://kraytex.com";
 
 const OG_LOCALE: Record<string, string> = {
   en: "en_US",

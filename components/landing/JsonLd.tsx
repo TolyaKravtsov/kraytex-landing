@@ -1,10 +1,10 @@
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://kraytex.io/#organization",
+  "@id": "https://kraytex.com/#organization",
   name: "KRAYTEX VISION SYSTEMS AG",
-  url: "https://kraytex.io",
-  logo: "https://kraytex.io/logo.svg",
+  url: "https://kraytex.com",
+  logo: "https://kraytex.com/logo.svg",
   description:
     "Industrial computer vision systems — defect detection, visual inspection, and object tracking deployed on-premise in 2–5 days.",
   email: "tolyakravtsov@kraytex.com",
@@ -37,18 +37,18 @@ const organizationSchema = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://kraytex.io/#website",
-  url: "https://kraytex.io",
+  "@id": "https://kraytex.com/#website",
+  url: "https://kraytex.com",
   name: "KRAYTEX",
-  publisher: { "@id": "https://kraytex.io/#organization" },
+  publisher: { "@id": "https://kraytex.com/#organization" },
 };
 
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://kraytex.io/#service",
+  "@id": "https://kraytex.com/#service",
   name: "Industrial Computer Vision Systems",
-  provider: { "@id": "https://kraytex.io/#organization" },
+  provider: { "@id": "https://kraytex.com/#organization" },
   serviceType: "Computer Vision AI Deployment",
   description:
     "Custom-trained computer vision models for defect detection, automated inspection, object tracking, process monitoring, OCR label verification, and safety compliance — deployed on-premise in 2–5 days.",
