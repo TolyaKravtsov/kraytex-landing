@@ -44,7 +44,7 @@ export function IntroSection() {
           style={{ gap: "clamp(24px, 4vw, 56px)" }}
         >
           {/* Left: heading, body, CTA */}
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "28px" }}>
+          <div style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: "28px" }}>
             <Reveal immediate delay={80}>
               <h1
                 style={{
@@ -104,14 +104,20 @@ export function IntroSection() {
             <IntroCta />
           </div>
 
-          {/* Right: lemon vertical product demo */}
-          <Reveal immediate delay={200}>
-            <ScanlineVideo
-              src="/demo/demo-lemon.mp4"
-              poster="/demo/demo-lemon-poster.jpg"
-              aspectRatio="9/16"
-            />
-          </Reveal>
+          {/* Right: lemon vertical product demo.
+              Explicit sizing div stops Reveal's width:100% from eating the flex row. */}
+          <div
+            className="self-center md:self-start"
+            style={{ width: "clamp(200px, 28vw, 340px)", flexShrink: 0 }}
+          >
+            <Reveal immediate delay={200}>
+              <ScanlineVideo
+                src="/demo/demo-lemon.mp4"
+                poster="/demo/demo-lemon-poster.jpg"
+                aspectRatio="9/16"
+              />
+            </Reveal>
+          </div>
         </div>
 
       </div>

@@ -13,21 +13,41 @@
     "eyebrow": "Уже в производстве",
     "heading1": "Видеть каждый дефект.",
     "heading2pre": "Считать каждую единицу.",
-    "rotatingWords": ["Обнаружение", "Автоматизация", "Интеграция"],
-    "body": "Большинство линий считают вручную, проверяют качество по выборке, измеряют производительность в конце смены — к тому моменту 3–6 часов брака уже в упаковке, порой уже отгружено. Камера обучена на вашем видео, работает на вашем оборудовании, подключена к ERP. Живой пример: линия сортировки тюльпанов, три дня от первых кадров до синхронизации с ERP. Пришлите десять минут видео — к концу недели скажем, что именно выявим.",
+    "rotatingWords": [
+      "Обнаружение",
+      "Автоматизация",
+      "Интеграция"
+    ],
+    "body": "Пришлите десять минут видео — к концу недели скажем, что именно выявим.",
     "ctaPrimary": "Пришлите нам ваше видео",
     "ctaSecondary": "Как это работает"
   },
   "DemoMarquee": {
     "images": [
-      { "alt": "Agricultural deployment — object detection on produce conveyor" },
-      { "alt": "Agricultural sorting — vision-based grading on the line" },
-      { "alt": "Maintenance prediction — anomaly detected on industrial equipment" },
-      { "alt": "Automotive cut-outs — part presence and position verification" },
-      { "alt": "Automotive warning label — label detection and compliance check" },
-      { "alt": "Display analysis — real-time reading of industrial screens" },
-      { "alt": "Real-time event monitoring — live detection feed on the floor" },
-      { "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure" }
+      {
+        "alt": "Agricultural deployment — object detection on produce conveyor"
+      },
+      {
+        "alt": "Agricultural sorting — vision-based grading on the line"
+      },
+      {
+        "alt": "Maintenance prediction — anomaly detected on industrial equipment"
+      },
+      {
+        "alt": "Automotive cut-outs — part presence and position verification"
+      },
+      {
+        "alt": "Automotive warning label — label detection and compliance check"
+      },
+      {
+        "alt": "Display analysis — real-time reading of industrial screens"
+      },
+      {
+        "alt": "Real-time event monitoring — live detection feed on the floor"
+      },
+      {
+        "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure"
+      }
     ]
   },
   "Marquee": {

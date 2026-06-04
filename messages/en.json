@@ -13,21 +13,41 @@
     "eyebrow": "Running in production",
     "heading1": "See every defect.",
     "heading2pre": "Count every unit.",
-    "rotatingWords": ["Detection", "Automation", "Integration"],
-    "body": "Most lines count by hand, catch defects by sampling, and measure throughput at shift end — by which point 3–6 hours of bad output is already packaged, sometimes shipped. Camera trained on your footage, on your hardware, connected to your ERP. Live: tulip grading line, three days from first footage to ERP push. Send us ten minutes — we'll tell you what we'd catch by end of week.",
+    "rotatingWords": [
+      "Detection",
+      "Automation",
+      "Integration"
+    ],
+    "body": "Send us ten minutes — we'll tell you what we'd catch by end of week.",
     "ctaPrimary": "Send us your footage",
     "ctaSecondary": "See how it works"
   },
   "DemoMarquee": {
     "images": [
-      { "alt": "Agricultural deployment — object detection on produce conveyor" },
-      { "alt": "Agricultural sorting — vision-based grading on the line" },
-      { "alt": "Maintenance prediction — anomaly detected on industrial equipment" },
-      { "alt": "Automotive cut-outs — part presence and position verification" },
-      { "alt": "Automotive warning label — label detection and compliance check" },
-      { "alt": "Display analysis — real-time reading of industrial screens" },
-      { "alt": "Real-time event monitoring — live detection feed on the floor" },
-      { "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure" }
+      {
+        "alt": "Agricultural deployment — object detection on produce conveyor"
+      },
+      {
+        "alt": "Agricultural sorting — vision-based grading on the line"
+      },
+      {
+        "alt": "Maintenance prediction — anomaly detected on industrial equipment"
+      },
+      {
+        "alt": "Automotive cut-outs — part presence and position verification"
+      },
+      {
+        "alt": "Automotive warning label — label detection and compliance check"
+      },
+      {
+        "alt": "Display analysis — real-time reading of industrial screens"
+      },
+      {
+        "alt": "Real-time event monitoring — live detection feed on the floor"
+      },
+      {
+        "alt": "Steam pipe inspection — surface anomaly detection in energy infrastructure"
+      }
     ]
   },
   "Marquee": {

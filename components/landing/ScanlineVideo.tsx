@@ -70,8 +70,6 @@ export function ScanlineVideo({ src, poster, aspectRatio = "16/9" }: ScanlineVid
     <div
       style={{
         width: "100%",
-        maxWidth: aspectRatio === "9/16" ? "clamp(200px, 30vw, 340px)" : "100%",
-        alignSelf: aspectRatio === "9/16" ? "flex-start" : undefined,
         aspectRatio,
         background: "#0a0a0c",
         position: "relative",
