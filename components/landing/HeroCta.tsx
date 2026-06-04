@@ -20,8 +20,7 @@ export function HeroCta() {
     gap: "8px",
     borderRadius: "6px",
     transition: "opacity 0.15s",
-    width: "210px",
-    boxSizing: "border-box",
+    whiteSpace: "nowrap",
   };
 
   return (

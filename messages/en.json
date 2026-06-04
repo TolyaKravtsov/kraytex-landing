@@ -14,7 +14,7 @@
     "heading1": "See every defect.",
     "heading2pre": "Count every unit.",
     "heading2post": "in days —",
-    "rotatingWords": ["Integrated", "Live", "Fast"],
+    "rotatingWords": ["Detection", "Automation", "Integration"],
     "body": "Most lines count by hand, catch defects by sampling, and measure throughput at shift end — by which point 3–6 hours of bad output is already packaged, sometimes shipped. Camera trained on your footage, on your hardware, connected to your ERP. Live: tulip grading line, three days from first footage to ERP push. Send us ten minutes — we'll tell you what we'd catch by end of week.",
     "ctaPrimary": "Send us your footage",
     "ctaSecondary": "See how it works"

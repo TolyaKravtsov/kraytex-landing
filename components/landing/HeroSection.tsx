@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import RotatingText from "@/components/RotatingText";
+import { TrueFocus } from "@/components/TrueFocus";
 import { HeroCta } from "./HeroCta";
 
 export function HeroSection() {
@@ -39,9 +39,9 @@ export function HeroSection() {
 
         <Reveal immediate delay={80}>
           <h1
+            className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between"
             style={{
               fontFamily: "var(--font-display)",
-              fontSize: "clamp(48px, 9vw, 128px)",
               fontWeight: 300,
               lineHeight: 1.04,
               letterSpacing: "-0.02em",
@@ -49,58 +49,32 @@ export function HeroSection() {
               margin: 0,
             }}
           >
-            <span style={{ display: "block" }}>{translations("heading1")}</span>
-            <span style={{ display: "block" }}>
-              {translations("heading2pre")}{" "}
-              <em
-                style={{
-                  fontStyle: "italic",
-                  color: "var(--cv-accent)",
-                  fontWeight: 400,
-                  display: "inline-grid",
-                  verticalAlign: "bottom",
-                }}
-              >
-                {rotatingWords.map((word, wordIndex) => (
-                  <span
-                    key={wordIndex}
-                    aria-hidden="true"
-                    style={{
-                      gridArea: "1/1",
-                      visibility: "hidden",
-                      pointerEvents: "none",
-                    }}
-                  >
-                    {word}
-                  </span>
-                ))}
-                <span
-                  style={{
-                    gridArea: "1/1",
-                    overflow: "hidden",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  <RotatingText
-                    texts={rotatingWords}
-                    rotationInterval={2200}
-                    splitBy="characters"
-                    staggerDuration={0.025}
-                    staggerFrom="first"
-                    transition={{
-                      type: "spring",
-                      damping: 28,
-                      stiffness: 280,
-                    }}
-                    initial={{ y: "110%", opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    exit={{ y: "-110%", opacity: 0 }}
-                    mainClassName="hero-rotating-text"
-                  />
-                </span>
-              </em>
-            </span>
+            <div className="flex-1">
+              <span className="block" style={{ fontSize: "clamp(28px, 5vw, 72px)" }}>
+                {translations("heading1")}
+              </span>
+              <span className="block" style={{ fontSize: "clamp(28px, 5vw, 72px)" }}>
+                {translations("heading2pre")} {translations("heading2post")}
+              </span>
+            </div>
+            <em
+              className="flex-1"
+              style={{
+                fontStyle: "italic",
+                color: "var(--cv-accent)",
+                fontWeight: 400,
+                fontSize: "clamp(36px, 6vw, 96px)",
+              }}
+            >
+              <TrueFocus
+                sentence={rotatingWords.join(" ")}
+                borderColor="var(--cv-accent)"
+                glowColor="var(--cv-accent)"
+                blurAmount={4}
+                animationDuration={0.6}
+                pauseBetweenAnimations={1.8}
+              />
+            </em>
           </h1>
         </Reveal>
 
