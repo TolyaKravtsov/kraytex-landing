@@ -39,12 +39,12 @@ const CORNER_POSITIONS = [
   },
 ] as const;
 
-interface HeroVideoProps {
+interface ScanlineVideoProps {
   src: string;
   poster?: string;
 }
 
-export function HeroVideo({ src, poster }: HeroVideoProps) {
+export function ScanlineVideo({ src, poster }: ScanlineVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {

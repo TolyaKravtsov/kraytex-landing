@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/ui/Reveal";
 
-export function HeroCta() {
+export function IntroCta() {
   const translations = useTranslations("Hero");
 
   const sharedStyle: React.CSSProperties = {

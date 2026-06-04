@@ -1,5 +1,5 @@
 import { Nav } from "@/components/landing/Nav";
-import { HeroSection } from "@/components/landing/HeroSection";
+import { IntroSection } from "@/components/landing/IntroSection";
 import { MarqueeStrip } from "@/components/landing/MarqueeStrip";
 import { DemoMarquee } from "@/components/landing/DemoMarquee";
 import { SolutionsSection } from "@/components/landing/SolutionsSection";
@@ -15,7 +15,7 @@ export default function HomePage() {
     <>
       <Nav />
       <main style={{ paddingTop: "68px" }}>
-        <HeroSection />
+        <IntroSection />
         <DemoMarquee />
         <SolutionsSection />
         <StatsSection />

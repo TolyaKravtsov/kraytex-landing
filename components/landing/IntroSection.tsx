@@ -4,9 +4,9 @@ import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { TrueFocus } from "@/components/TrueFocus";
-import { HeroCta } from "./HeroCta";
+import { IntroCta } from "./IntroCta";
 
-export function HeroSection() {
+export function IntroSection() {
   const translations = useTranslations("Hero");
   const rotatingWords = translations.raw("rotatingWords") as string[];
 
@@ -54,7 +54,7 @@ export function HeroSection() {
                 {translations("heading1")}
               </span>
               <span className="block" style={{ fontSize: "clamp(28px, 5vw, 72px)" }}>
-                {translations("heading2pre")} {translations("heading2post")}
+                {translations("heading2pre")}
               </span>
             </div>
             <em
@@ -92,7 +92,7 @@ export function HeroSection() {
           </p>
         </Reveal>
 
-        <HeroCta />
+        <IntroCta />
       </div>
     </section>
   );
