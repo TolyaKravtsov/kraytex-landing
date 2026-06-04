@@ -4,6 +4,7 @@ import { MarqueeStrip } from "@/components/landing/MarqueeStrip";
 import { DemoMarquee } from "@/components/landing/DemoMarquee";
 import { SolutionsSection } from "@/components/landing/SolutionsSection";
 import { StatsSection } from "@/components/landing/StatsSection";
+import { DemoVideoSection } from "@/components/landing/DemoVideoSection";
 import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
 import { IndustriesSection } from "@/components/landing/IndustriesSection";
 import { TechSection } from "@/components/landing/TechSection";
@@ -19,6 +20,7 @@ export default function HomePage() {
         <DemoMarquee />
         <SolutionsSection />
         <StatsSection />
+        <DemoVideoSection />
         <MarqueeStrip />
         <HowItWorksSection />
         <IndustriesSection />

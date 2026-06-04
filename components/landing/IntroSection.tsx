@@ -114,14 +114,6 @@ export function IntroSection() {
           </Reveal>
         </div>
 
-        {/* Full-width screen recording demo */}
-        <Reveal immediate delay={280}>
-          <ScanlineVideo
-            src="/demo/demo-screen.mp4"
-            poster="/demo/demo-screen-poster.jpg"
-            aspectRatio="16/9"
-          />
-        </Reveal>
       </div>
     </section>
   );
