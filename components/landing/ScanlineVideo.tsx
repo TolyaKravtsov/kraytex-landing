@@ -42,9 +42,10 @@ const CORNER_POSITIONS = [
 interface ScanlineVideoProps {
   src: string;
   poster?: string;
+  aspectRatio?: string;
 }
 
-export function ScanlineVideo({ src, poster }: ScanlineVideoProps) {
+export function ScanlineVideo({ src, poster, aspectRatio = "16/9" }: ScanlineVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -69,8 +70,8 @@ export function ScanlineVideo({ src, poster }: ScanlineVideoProps) {
     <div
       style={{
         width: "100%",
-        maxWidth: "560px",
-        aspectRatio: "16/9",
+        maxWidth: aspectRatio === "9/16" ? "clamp(200px, 30vw, 340px)" : "100%",
+        aspectRatio,
         background: "#0a0a0c",
         position: "relative",
         overflow: "hidden",

@@ -75,6 +75,20 @@ export function buildLocaleMetadata(locale: string): Metadata {
           alt: "KRAYTEX — Industrial Computer Vision Systems",
         },
       ],
+      videos: [
+        {
+          url: `${SITE_URL}/demo/demo-screen.mp4`,
+          width: 1280,
+          height: 720,
+          type: "video/mp4",
+        },
+        {
+          url: `${SITE_URL}/demo/demo-lemon.mp4`,
+          width: 540,
+          height: 960,
+          type: "video/mp4",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
