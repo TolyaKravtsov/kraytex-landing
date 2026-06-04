@@ -23,7 +23,6 @@ export function StatCard({ statKey, countTo, prefix, suffix, revealDelay }: Stat
           padding: "clamp(24px, 3vw, 36px)",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
           gap: "16px",
           height: "100%",
           boxSizing: "border-box",
