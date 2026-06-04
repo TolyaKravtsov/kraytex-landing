@@ -39,10 +39,7 @@ export function IntroSection() {
         </Reveal>
 
         {/* Two-column: text + lemon vertical demo */}
-        <div
-          className="flex flex-col md:flex-row md:items-start"
-          style={{ gap: "clamp(24px, 4vw, 56px)" }}
-        >
+        <div className="flex flex-col md:flex-row md:items-start" style={{ gap: "clamp(24px, 4vw, 56px)" }}>
           {/* Left: heading, body, CTA */}
           <div style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: "28px" }}>
             <Reveal immediate delay={80}>
@@ -59,9 +56,7 @@ export function IntroSection() {
                   gap: "0",
                 }}
               >
-                <span style={{ fontSize: "clamp(28px, 5vw, 72px)", display: "block" }}>
-                  {translations("heading1")}
-                </span>
+                <span style={{ fontSize: "clamp(28px, 5vw, 72px)", display: "block" }}>{translations("heading1")}</span>
                 <span style={{ fontSize: "clamp(28px, 5vw, 72px)", display: "block" }}>
                   {translations("heading2pre")}
                 </span>
@@ -106,20 +101,12 @@ export function IntroSection() {
 
           {/* Right: lemon vertical product demo.
               Explicit sizing div stops Reveal's width:100% from eating the flex row. */}
-          <div
-            className="self-center md:self-start"
-            style={{ width: "clamp(200px, 28vw, 340px)", flexShrink: 0 }}
-          >
+          <div className="self-center md:self-start" style={{ width: "clamp(200px, 28vw, 340px)", flexShrink: 0 }}>
             <Reveal immediate delay={200}>
-              <ScanlineVideo
-                src="/demo/demo-lemon.mp4"
-                poster="/demo/demo-lemon-poster.jpg"
-                aspectRatio="9/16"
-              />
+              <ScanlineVideo src="/demo/demo-lemon.mp4" poster="/demo/demo-lemon-poster.jpg" aspectRatio="9/16" />
             </Reveal>
           </div>
         </div>
-
       </div>
     </section>
   );

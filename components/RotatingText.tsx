@@ -93,7 +93,7 @@ const RotatingText = forwardRef<RotatingTextRef, RotatingTextProps>((props, ref)
     if (!auto) return;
     const intervalId = setInterval(next, rotationInterval);
     return () => clearInterval(intervalId);
-  }, [currentTextIndex, texts.length, loop, rotationInterval, auto]);
+  }, [currentTextIndex, texts.length, loop, rotationInterval, auto]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <motion.span className={cn("text-rotate", mainClassName)} {...rest} layout transition={transition}>

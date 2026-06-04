@@ -35,6 +35,7 @@ export function LogoLoopItem({ item, itemKey, renderItem }: LogoLoopItemProps) {
       {(item as NodeLogoItem).node}
     </span>
   ) : (
+    // eslint-disable-next-line @next/next/no-img-element
     <img
       src={(item as ImageLogoItem).src}
       alt={(item as ImageLogoItem).alt ?? ""}

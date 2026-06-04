@@ -16,11 +16,7 @@ export function DemoVideoSection() {
     >
       <div style={{ maxWidth: "1240px", margin: "0 auto" }}>
         <Reveal>
-          <ScanlineVideo
-            src="/demo/demo-screen.mp4"
-            poster="/demo/demo-screen-poster.jpg"
-            aspectRatio="16/9"
-          />
+          <ScanlineVideo src="/demo/demo-screen.mp4" poster="/demo/demo-screen-poster.jpg" aspectRatio="16/9" />
         </Reveal>
       </div>
     </section>
