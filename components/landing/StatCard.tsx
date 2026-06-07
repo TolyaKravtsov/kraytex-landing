@@ -6,13 +6,14 @@ import { CountUp } from "@/components/ui/CountUp";
 
 type StatCardProps = {
   statKey: string;
-  countTo: number;
+  countTo?: number;
+  staticValue?: string;
   prefix?: string;
   suffix?: string;
   revealDelay: number;
 };
 
-export function StatCard({ statKey, countTo, prefix, suffix, revealDelay }: StatCardProps) {
+export function StatCard({ statKey, countTo, staticValue, prefix, suffix, revealDelay }: StatCardProps) {
   const translations = useTranslations("Stats");
 
   return (
@@ -47,21 +48,37 @@ export function StatCard({ statKey, countTo, prefix, suffix, revealDelay }: Stat
             overflow: "hidden",
           }}
         >
-          <CountUp
-            to={countTo}
-            prefix={prefix}
-            suffix={suffix}
-            duration={1800}
-            style={{
-              fontFamily: "var(--font-display)",
-              fontSize: "clamp(36px, 3.6vw, 56px)",
-              fontWeight: 300,
-              lineHeight: 1,
-              letterSpacing: "-0.03em",
-              color: "var(--cv-text)",
-              flexShrink: 0,
-            }}
-          />
+          {staticValue ? (
+            <span
+              style={{
+                fontFamily: "var(--font-display)",
+                fontSize: "clamp(36px, 3.6vw, 56px)",
+                fontWeight: 300,
+                lineHeight: 1,
+                letterSpacing: "-0.03em",
+                color: "var(--cv-text)",
+                flexShrink: 0,
+              }}
+            >
+              {staticValue}
+            </span>
+          ) : (
+            <CountUp
+              to={countTo ?? 0}
+              prefix={prefix}
+              suffix={suffix}
+              duration={1800}
+              style={{
+                fontFamily: "var(--font-display)",
+                fontSize: "clamp(36px, 3.6vw, 56px)",
+                fontWeight: 300,
+                lineHeight: 1,
+                letterSpacing: "-0.03em",
+                color: "var(--cv-text)",
+                flexShrink: 0,
+              }}
+            />
+          )}
           <span
             style={{
               fontFamily: "var(--font-display)",

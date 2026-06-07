@@ -132,6 +132,10 @@
       }
     }
   },
+  "DemoVideo": {
+    "eyebrow": "Live-Einsatz",
+    "heading": "Tulpenzählung — live im Betrieb."
+  },
   "Process": {
     "eyebrow": "So funktioniert es",
     "heading": "Ihre Aufgabe: 10 Minuten filmen. Unsere Aufgabe: alles andere.",

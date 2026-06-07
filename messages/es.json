@@ -132,6 +132,10 @@
       }
     }
   },
+  "DemoVideo": {
+    "eyebrow": "En producción",
+    "heading": "Clasificación de tulipanes — en directo."
+  },
   "Process": {
     "eyebrow": "Cómo funciona",
     "heading": "Tu tarea: grabar 10 minutos. La nuestra: todo lo demás.",

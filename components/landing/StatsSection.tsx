@@ -8,7 +8,8 @@ import { StatCard } from "./StatCard";
 
 type StatData = {
   key: string;
-  countTo: number;
+  countTo?: number;
+  staticValue?: string;
   prefix?: string;
   suffix?: string;
 };
@@ -16,7 +17,7 @@ type StatData = {
 const STATS: StatData[] = [
   { key: "1", countTo: 5, prefix: "2–" },
   { key: "2", countTo: 10, prefix: "~" },
-  { key: "3", countTo: 50, prefix: "<" },
+  { key: "3", staticValue: "24/7" },
   { key: "4", countTo: 100, suffix: "%" },
 ];
 
@@ -73,11 +74,12 @@ export function StatsSection() {
 
         {/* Stats grid */}
         <div className="stats-grid" style={{ gap: "1px", background: "var(--cv-border)" }}>
-          {STATS.map(({ key: statKey, countTo, prefix, suffix }, statIndex) => (
+          {STATS.map(({ key: statKey, countTo, staticValue, prefix, suffix }, statIndex) => (
             <StatCard
               key={statKey}
               statKey={statKey}
               countTo={countTo}
+              staticValue={staticValue}
               prefix={prefix}
               suffix={suffix}
               revealDelay={statIndex * 80}

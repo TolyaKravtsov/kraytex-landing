@@ -132,6 +132,10 @@
       }
     }
   },
+  "DemoVideo": {
+    "eyebrow": "Live deployment",
+    "heading": "Tulip sorting — live on the line."
+  },
   "Process": {
     "eyebrow": "How it works",
     "heading": "Your job: film 10 minutes. Our job: everything else.",
