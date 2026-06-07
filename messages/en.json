@@ -119,10 +119,10 @@
         "desc": "Ten minutes of recording from any camera — your phone, an IP camera, or a GoPro — is your entire commitment at this stage."
       },
       "3": {
-        "value": "<50",
-        "unit": "ms",
-        "label": "Every unit checked — no sampling, no end-of-shift gaps",
-        "desc": "Every unit checked in under 50ms — zero sampling, every unit, every shift, no exceptions."
+        "value": "24/7",
+        "unit": "",
+        "label": "Runs without breaks or fatigue",
+        "desc": "The model doesn't take breaks or lose focus at the end of a shift — every hour performs the same."
       },
       "4": {
         "value": "100%",

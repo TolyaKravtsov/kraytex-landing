@@ -119,10 +119,10 @@
         "desc": "Dziesięć minut nagrania z dowolnej kamery — Twój telefon, kamera IP lub GoPro — to cały Twój wkład na tym etapie."
       },
       "3": {
-        "value": "<50",
-        "unit": "ms",
-        "label": "Każda jednostka sprawdzona — bez próbkowania, bez luk na koniec zmiany",
-        "desc": "Każda jednostka sprawdzona w mniej niż 50 ms — zero próbkowania, każda jednostka, każda zmiana, bez wyjątków."
+        "value": "24/7",
+        "unit": "",
+        "label": "Działa bez przerw i zmęczenia",
+        "desc": "Model nie robi przerw ani nie traci koncentracji pod koniec zmiany — każda godzina wypada tak samo."
       },
       "4": {
         "value": "100%",

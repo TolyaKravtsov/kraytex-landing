@@ -22,6 +22,15 @@ export function buildLocaleMetadata(locale: string): Metadata {
 
   return {
     metadataBase: new URL(SITE_URL),
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "any" },
+        { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+        { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
+        { url: "/icon.svg", type: "image/svg+xml" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+    },
     title: {
       default: "KRAYTEX — Industrial Computer Vision Systems",
       template: "%s | KRAYTEX",

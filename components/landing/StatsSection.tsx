@@ -15,7 +15,7 @@ type StatData = {
 
 const STATS: StatData[] = [
   { key: "1", countTo: 5, prefix: "2–" },
-  { key: "2", countTo: 400, prefix: "~" },
+  { key: "2", countTo: 10, prefix: "~" },
   { key: "3", countTo: 50, prefix: "<" },
   { key: "4", countTo: 100, suffix: "%" },
 ];

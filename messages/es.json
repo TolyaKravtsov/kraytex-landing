@@ -119,10 +119,10 @@
         "desc": "Diez minutos de grabación con cualquier cámara — tu teléfono, una cámara IP o una GoPro — es tu único compromiso en esta etapa."
       },
       "3": {
-        "value": "<50",
-        "unit": "ms",
-        "label": "Cada unidad verificada — sin muestreo, sin lagunas al final del turno",
-        "desc": "Cada unidad verificada en menos de 50 ms — cero muestreo, cada unidad, cada turno, sin excepciones."
+        "value": "24/7",
+        "unit": "",
+        "label": "Funciona sin pausas ni fatiga",
+        "desc": "El modelo no toma descansos ni pierde concentración al final del turno — cada hora rinde igual."
       },
       "4": {
         "value": "100%",

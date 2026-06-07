@@ -119,10 +119,10 @@
         "desc": "Zehn Minuten Aufnahme mit einer beliebigen Kamera — Ihr Telefon, eine IP-Kamera oder eine GoPro — das ist Ihr gesamter Aufwand in dieser Phase."
       },
       "3": {
-        "value": "<50",
-        "unit": "ms",
-        "label": "Jede Einheit geprüft — kein Sampling, keine Schichtendlücken",
-        "desc": "Jede Einheit geprüft in unter 50 ms — kein Sampling, jede Einheit, jede Schicht, ohne Ausnahme."
+        "value": "24/7",
+        "unit": "",
+        "label": "Läuft ohne Pausen oder Ermüdung",
+        "desc": "Das Modell macht keine Pausen und verliert am Schichtende nicht die Konzentration — jede Stunde liefert dieselbe Leistung."
       },
       "4": {
         "value": "100%",
