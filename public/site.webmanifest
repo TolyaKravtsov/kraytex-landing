@@ -1,0 +1,21 @@
+{
+  "name": "KRAYTEX",
+  "short_name": "KRAYTEX",
+  "description": "Industrial Computer Vision Systems",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#1f4fd0",
+  "icons": [
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

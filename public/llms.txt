@@ -1,0 +1,52 @@
+# KRAYTEX — Industrial Computer Vision Systems
+
+> KRAYTEX deploys custom-trained computer vision models on your production hardware in 2–5 business days. No cloud required. No months-long engagements.
+
+## What We Do
+
+KRAYTEX builds practical industrial automation for businesses that need to count, detect, and track objects in physical processes. We replace manual, error-prone observation with a camera + custom-trained AI model that runs 24/7.
+
+**Core pipeline (2–5 days):**
+1. Customer films 3–10 minutes of their process with an existing IP camera
+2. We extract 300–500 frames using OpenCV
+3. Frames annotated in Roboflow using SAM3 auto-labeling
+4. YOLOv8n model trained (~100 epochs, ~30 min on GPU)
+5. Deployed on-premise via Docker Compose; results pushed to ERP/dashboard via FastAPI
+
+## Six Capabilities
+
+- **Defect & Anomaly Detection** — 100% automated QA coverage, replacing manual sampling
+- **Automated Visual Inspection** — score every unit against an objective standard every shift
+- **Object & Asset Tracking** — follow products, parts, or vehicles through a facility in real time
+- **Process Monitoring** — measure throughput and cycle time from existing cameras
+- **OCR & Label Verification** — read lot codes and serials at speed; catch mismatches before shipment
+- **Safety & PPE Compliance** — detect missing equipment and restricted-zone breaches automatically
+
+## Industries
+
+Agriculture & Food, Manufacturing, Logistics & Warehousing, Construction & Safety, Retail & Inventory, Pharmaceuticals
+
+## Technology
+
+- Detection model: YOLOv8n (Ultralytics)
+- Tracking: ByteTrack
+- Annotation: Roboflow + SAM3
+- Training: Google Colab GPU
+- Inference: OpenCV + YOLO .pt weights
+- Backend: FastAPI + PostgreSQL + Redis
+- Deployment: Docker Compose, on-premise
+
+## Pricing Model
+
+Project-based. Contact for a quote based on your specific use case and camera setup.
+
+## Contact
+
+- Email: tolyakravtsov@kraytex.com
+- Phone: +48 500 613 730
+- Location: Warsaw, Poland
+- Website: https://kraytex.com
+
+## Company
+
+KRAYTEX VISION SYSTEMS AG — Warsaw, Poland. Small, focused team. Fast deployment, practical results.

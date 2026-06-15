@@ -29,6 +29,13 @@ export async function POST(req: Request) {
   });
 
   if (error) {
+    console.error("[contact] resend error", {
+      code: error.name,
+      message: error.message,
+      from: "KRAYTEX Contact <onboarding@resend.dev>",
+      to: "tolyakravtsov@kraytex.com",
+      subject: `New inquiry from ${name} — ${company}`,
+    });
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 

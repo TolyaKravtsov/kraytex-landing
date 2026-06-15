@@ -113,7 +113,62 @@ const serviceSchema = {
   },
 };
 
-const schemas = [organizationSchema, websiteSchema, serviceSchema];
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "How long does it take to deploy a custom computer vision system?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "KRAYTEX deploys custom-trained computer vision models in 2–5 business days from receiving camera footage. The process: film your process with an existing IP camera → extract frames → annotate with Roboflow + SAM3 → train YOLOv8n on GPU (~30 min) → deploy on-premise via Docker Compose.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What types of defects can industrial computer vision detect?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Industrial computer vision can detect surface cracks, corrosion, contamination, dimensional deviations, missing components, label mismatches, and foreign objects on production lines — at frame rate with 24/7 coverage and no human fatigue.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Does the computer vision system require cloud connectivity?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "No. KRAYTEX systems are deployed entirely on-premise using Docker Compose. The model runs locally on your hardware using OpenCV and YOLO weights. Results are pushed to your existing ERP or dashboard via a local API — no cloud dependency or data leaving your facility.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What industries use industrial computer vision?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Industrial computer vision is used in manufacturing (defect detection, assembly verification), agriculture (produce counting, yield estimation), logistics (parcel damage, dock throughput), construction (PPE compliance, zone monitoring), retail (shelf stock, queue estimation), and pharmaceuticals (fill-level inspection, label verification).",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What hardware is needed to run a computer vision inspection system?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "KRAYTEX systems run on standard industrial hardware: an existing IP camera plus an on-premise server or industrial PC with sufficient CPU/GPU. No specialized cameras required — the model is trained on footage from whatever cameras you already have installed.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How accurate are YOLOv8-based defect detection models?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "YOLOv8 models trained on production-specific data typically achieve 90–98% precision and recall on the target defect classes after 100 training epochs. Accuracy depends on data quality, lighting consistency, and defect variability — KRAYTEX tunes each model to your specific production conditions.",
+      },
+    },
+  ],
+};
+
+const schemas = [organizationSchema, websiteSchema, serviceSchema, faqSchema];
 
 export function JsonLd() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }} />;

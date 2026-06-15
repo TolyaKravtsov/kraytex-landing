@@ -27,10 +27,10 @@ export function buildLocaleMetadata(locale: string): Metadata {
         { url: "/favicon.ico", sizes: "any" },
         { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
         { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
-        { url: "/icon.svg", type: "image/svg+xml" },
       ],
       apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
     },
+    manifest: "/site.webmanifest",
     title: {
       default: "KRAYTEX — Industrial Computer Vision Systems",
       template: "%s | KRAYTEX",
@@ -111,5 +111,8 @@ export function buildLocaleMetadata(locale: string): Metadata {
       languages: hreflangAlternates,
     },
     category: "technology",
+    other: {
+      "llms-txt": `${SITE_URL}/llms.txt`,
+    },
   };
 }

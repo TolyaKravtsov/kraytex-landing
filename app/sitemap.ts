@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const SITE_URL = "https://kraytex.com";
-const locales = ["en", "es", "de", "uk", "ru"] as const;
+const locales = ["en", "es", "de", "uk", "ru", "pl"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return locales.map(locale => ({
