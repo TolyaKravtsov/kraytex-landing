@@ -32,6 +32,10 @@ const organizationSchema = {
     "Computer Vision AI",
     "Automated Quality Control",
   ],
+  sameAs: [
+    "https://www.linkedin.com/company/kraytex",
+    "https://github.com/kraytex",
+  ],
 };
 
 const websiteSchema = {
