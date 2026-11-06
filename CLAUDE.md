@@ -1,3 +1,4 @@
 # CLAUDE.md
 
-@doc/index.md
+@AGENTS.md
+@docs/index.md
