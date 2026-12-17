@@ -7,14 +7,14 @@ const organizationSchema = {
   logo: "https://kraytex.com/logo.svg",
   description:
     "Industrial computer vision systems — defect detection, visual inspection, and object tracking deployed on-premise in 2–5 days.",
-  email: "tolyakravtsov@kraytex.com",
+  email: "kotkovetss2000@gmail.com",
   telephone: "+48500613730",
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "sales",
     name: "Anatoli Krautsou",
     telephone: "+48500613730",
-    email: "tolyakravtsov@kraytex.com",
+    email: "kotkovetss2000@gmail.com",
     areaServed: "Worldwide",
     availableLanguage: ["English", "Polish", "Russian"],
   },

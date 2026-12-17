@@ -22,7 +22,7 @@ export async function POST(req: Request) {
 
   const { error } = await resend.emails.send({
     from: "KRAYTEX Contact <onboarding@resend.dev>",
-    to: "tolyakravtsov@kraytex.com",
+    to: "kotkovetss2000@gmail.com",
     replyTo: email,
     subject: `New inquiry from ${name} — ${company}`,
     text: `Name: ${name}\nCompany: ${company}\nEmail: ${email}\n\n${message}`,
@@ -33,7 +33,7 @@ export async function POST(req: Request) {
       code: error.name,
       message: error.message,
       from: "KRAYTEX Contact <onboarding@resend.dev>",
-      to: "tolyakravtsov@kraytex.com",
+      to: "kotkovetss2000@gmail.com",
       subject: `New inquiry from ${name} — ${company}`,
     });
     return NextResponse.json({ error: error.message }, { status: 500 });
